@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>CRM-9 Requirements Analysis</title>
+<style>body{font-family:Arial,sans-serif;margin:24px;color:#222} table{border-collapse:collapse;width:100%;margin:10px 0 22px} th,td{border:1px solid #bbb;padding:7px;vertical-align:top} th{background:#e8eef7} .blocked{color:#8a4b00}.covered{color:#176b30}.na{color:#555} code{background:#f4f4f4;padding:1px 3px}</style></head>
+<body>
+<h1>CRM-9 Requirements Analysis</h1>
+<h2>Jira issue</h2>
+<table><tr><th>Key</th><td>CRM-9</td></tr><tr><th>Title</th><td>Login Form Validations for basic Login with user credentials</td></tr><tr><th>Issue type</th><td>User Story</td></tr><tr><th>Status</th><td>To Do</td></tr><tr><th>Priority</th><td>High (Jira field; description also says High)</td></tr><tr><th>Labels / components</th><td>None recorded</td></tr><tr><th>Source URL / identifier</th><td><a href="https://manjeshvpw.atlassian.net/browse/CRM-9">https://manjeshvpw.atlassian.net/browse/CRM-9</a> (CRM-9)</td></tr></table>
+<h2>Story and description summary</h2>
+<p>As an existing user, the story requests secure, well-designed login through the Creatio CRM account using a business email and password. Invalid credentials are to produce errors. No dedicated Jira Acceptance Criteria field was identifiable; the Acceptance Criteria section in the Jira description is used as the source, as assumed in this analysis.</p>
+<h2>Requirements and acceptance criteria</h2>
+<table><tr><th>ID</th><th>Source statement / requirement</th><th>Classification</th></tr>
+<tr><td>CRM-9-US</td><td>Existing user logs in to Creatio CRM using business email and password through a secure, well-designed form.</td><td>User story</td></tr>
+<tr><td>AC-1</td><td>Business Email field is highlighted red and “Invalid email format” is displayed for invalid email format and domain names.</td><td>Acceptance criterion</td></tr>
+<tr><td>AC-2</td><td>Business Email field is highlighted red and “Invalid email format” is displayed when email is more than 400 characters.</td><td>Acceptance criterion</td></tr>
+<tr><td>AC-3</td><td>Password field is highlighted red and “Invalid value. Value must contain up to 100 characters” is displayed when password is more than 100 characters.</td><td>Acceptance criterion</td></tr>
+<tr><td>AC-4</td><td>“Invalid email or password” is displayed at the bottom of the page for invalid username/password and login attempt.</td><td>Acceptance criterion</td></tr>
+</table>
+<h2>Explicit and implicit requirements</h2>
+<ul><li><b>Explicit:</b> business email and password login fields; red field highlighting and exact error text for the listed cases; invalid credential error at page bottom.</li>
+<li><b>Implicit:</b> login submission action exists; existing-user credentials are available for positive setup; the application performs client/server validation; non-empty values are expected.</li>
+<li><b>Not specified:</b> exact valid domain policy, login URL, application URL, blank-field text, 400/100 boundary behavior for valid-format values, successful-login destination, account-lockout policy, and password character composition.</li></ul>
+<h2>Roles, constraints, assumptions, dependencies, and open questions</h2>
+<table><tr><th>Area</th><th>Detail</th></tr>
+<tr><td>Role</td><td>Existing user; no additional role/authorization matrix is supplied.</td></tr>
+<tr><td>Data constraints</td><td>Email invalid format/domain names and over 400 characters; password over 100 characters. Exact email/domain syntax and password composition are not stated.</td></tr>
+<tr><td>Assumptions</td><td>AC text is definitive. “1. Launch the application” and “2. Cancel the cookies” are mandatory common actions; subsequent navigation assumes a login form is reachable from the launched application. Test credentials are placeholders and must be provisioned separately.</td></tr>
+<tr><td>Dependencies</td><td>Creatio CRM availability, login endpoint/authentication service, application URL, test account and valid credentials, and browser/cookie behavior.</td></tr>
+<tr><td>Open questions</td><td>Which domain(s) are valid; whether exactly 400-character email and exactly 100-character password are accepted; successful-login destination; application URL; exact blank-field validation; and whether invalid credentials are field, account, or endpoint failures.</td></tr></table>
+<h2>Test-case inventory</h2>
+<table><tr><th>ID</th><th>Title</th><th>Type</th><th>Preconditions</th><th>Test data</th><th>Priority</th><th>Reference</th><th>Automation feasibility</th></tr>
+<tr><td>CRM-9-TC-001</td><td>Existing user can log in with valid business email and password</td><td>Positive / happy path</td><td>Application and login service available; valid existing-user credentials are provisioned.</td><td>Valid business email; valid password</td><td>High</td><td>CRM-9-US</td><td>Feasible once URL and credentials are configured</td></tr>
+<tr><td>CRM-9-TC-002</td><td>Invalid email format displays email error and red highlighting</td><td>Negative</td><td>Login form available.</td><td><code>not-an-email</code>; valid password</td><td>High</td><td>AC-1</td><td>Feasible</td></tr>
+<tr><td>CRM-9-TC-003</td><td>Unsupported/invalid email domain displays email error</td><td>Negative</td><td>Login form available; exact valid-domain policy available.</td><td>Email with disallowed domain, for example <code>user@invalid.invalid</code></td><td>High</td><td>AC-1</td><td>Feasible, domain policy must be confirmed</td></tr>
+<tr><td>CRM-9-TC-004</td><td>Email with more than 400 characters displays email error</td><td>Negative / boundary</td><td>Login form available.</td><td>Syntactically structured 401-character email</td><td>High</td><td>AC-2</td><td>Feasible</td></tr>
+<tr><td>CRM-9-TC-005</td><td>Email at 400-character boundary is evaluated consistently</td><td>Boundary / clarification</td><td>Login form available; 400-character email policy is clarified.</td><td>Exactly 400-character email</td><td>Medium</td><td>AC-2</td><td>Blocked pending policy clarification</td></tr>
+<tr><td>CRM-9-TC-006</td><td>Password with more than 100 characters displays password error</td><td>Negative / boundary</td><td>Login form available.</td><td>Valid email; 101-character password</td><td>High</td><td>AC-3</td><td>Feasible</td></tr>
+<tr><td>CRM-9-TC-007</td><td>Password at 100-character boundary is evaluated consistently</td><td>Boundary / clarification</td><td>Login form available; 100-character password policy is clarified.</td><td>Valid email; exactly 100-character password</td><td>Medium</td><td>AC-3</td><td>Blocked pending policy clarification</td></tr>
+<tr><td>CRM-9-TC-008</td><td>Invalid credentials display bottom-page error</td><td>Negative</td><td>Login form and authentication service available.</td><td>Known invalid email/password pair</td><td>High</td><td>AC-4</td><td>Feasible</td></tr>
+<tr><td>CRM-9-TC-009</td><td>Missing email and password are rejected</td><td>Negative / empty data</td><td>Login form available.</td><td>Both fields empty</td><td>High</td><td>CRM-9-US (implicit), AC-1/AC-3/AC-4 (not explicit for blanks)</td><td>Feasible, exact text needs clarification</td></tr>
+<tr><td>CRM-9-TC-010</td><td>Malformed email containing whitespace is rejected</td><td>Negative / malformed data</td><td>Login form available.</td><td><code>user name@example.com</code>; valid password</td><td>Medium</td><td>AC-1</td><td>Feasible</td></tr>
+</table>
+<h2>Coverage validation</h2>
+<table><tr><th>Requirement / criterion</th><th>Covered test case IDs</th><th>Status</th><th>Coverage and gaps</th></tr>
+<tr><td>CRM-9-US existing-user login</td><td>CRM-9-TC-001</td><td class="covered">Covered</td><td>Positive login covered with provisioned credentials assumption; URL, destination and test account not supplied.</td></tr>
+<tr><td>AC-1 invalid format/domain</td><td>CRM-9-TC-002, 003, 010</td><td class="covered">Covered (format/malformed); domain policy clarification</td><td>Invalid format, malformed data and disallowed-domain example covered. Exact valid-domain allowlist not supplied.</td></tr>
+<tr><td>AC-2 email more than 400 characters</td><td>CRM-9-TC-004</td><td class="covered">Covered</td><td>Over-limit case covered; TC-005 boundary is clarification-blocked because acceptance of exactly 400 characters is unspecified.</td></tr>
+<tr><td>AC-3 password more than 100 characters</td><td>CRM-9-TC-006</td><td class="covered">Covered</td><td>Over-limit case covered; TC-007 boundary is clarification-blocked because behavior at exactly 100 characters is unspecified.</td></tr>
+<tr><td>AC-4 invalid username/password bottom-page error</td><td>CRM-9-TC-008</td><td class="covered">Covered</td><td>Known-invalid credential pair assumed.</td></tr>
+<tr><td>Empty/missing fields</td><td>CRM-9-TC-009</td><td class="blocked">Needs clarification</td><td>No exact blank-field requirement or text supplied; test is included as implicit behavior.</td></tr>
+</table>
+<h2>Gaps and ambiguities</h2>
+<ul><li>Application URL/login route is not in the Jira description.</li><li>Valid domain allowlist and exact email syntax are not specified; domain TC-003 is illustrative.</li><li>Exactly 400-character email and exactly 100-character password behavior is not specified, so related boundary cases are blocked/needs clarification.</li><li>Successful-login destination and test account are not specified.</li><li>Blank-field and whitespace-only behavior/text are not specified.</li><li>No role matrix or authorization constraints are supplied; additional role tests are not applicable from the evidence.</li><li>Duplicate/long/malformed password composition details are not specified; duplicate login attempts are not a stated requirement.</li></ul>
+<h2>Applicability statement</h2>
+<p>Authorization/role, state-transition, integration-failure, duplicate, and lockout scenarios beyond the supplied story are not asserted. They remain out of scope unless dependencies or requirements are clarified; this avoids inventing unsupported requirements.</p>
+</body></html>

@@ -1,0 +1,21 @@
+{
+    "RegistrationForm":{
+        "username":"Master",
+        "emailaddress":"Master@test.com",
+        "name":"Master",
+        "password":"master@123",
+        "day":"26",
+        "month":"August",
+        "year":"2021",
+        "firstName":"Raj",
+        "lastName":"Kumar",
+        "address":"123, ABC Street",    
+    "country":"Canada",
+    "state":"Karnataka",
+    "city":"Bangalore",
+    "zipcode":"560001",
+    "mobileNumber":"9876543210"
+
+
+    }
+}

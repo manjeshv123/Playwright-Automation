@@ -1,0 +1,39 @@
+{
+    "verifyHomepge":"//i[@class='fa fa-home']",
+    "singUpLink":"//a[@href='/login']",
+    "newUserSignUp":"//h2[text()='New User Signup!']",
+    "userName":"//input[@name='name']",
+    "emailadrs":"//input[@placeholder='Email Address' and @data-qa='signup-email']",
+    "signUpButton":"//button[@data-qa='signup-button']",
+    "enterAccountInfo":"//b[text()='Enter Account Information']",
+    "titleRadio":"//input[@value='Mr']",
+    "name":"//input[@id='name']",
+    "emailid":"//input[@data-qa='email']",
+    "password":"//input[@id='password']",
+    "selectDay":"//select[@id='days']",
+    "selectMonth":"//select[@id='months']",
+    "selectYear":"//select[@id='years']",
+    "checkbox":"//input[@name='newsletter']",
+    "adrsFirstName":"//input[@id='first_name']",
+    "adrsLastName":"//input[@id='last_name']",
+    "address1":"//input[@name='address1']",
+    "selectCountry":"//select[@id='country']",
+    "state":"//input[@name='state']",
+    "city":"//input[@name='city']",
+    "zipcode":"//input[@name='zipcode']",
+    "mobileNumber":"//input[@name='mobile_number']",
+    "createAccount":"//button[text()='Create Account']",
+    "homepage":{
+        "homepagelink":"//i[@class='fa fa-home']",
+        "addtocarthover":"(//a[@data-product-id='1'])[1]",
+        "addtocart":"(//a[text()='Add to cart'])[1]"
+    },
+    "iframe":{
+        "iframelink":"//li[text()='iFrame']",
+        "iframelocator":"//iframe[@name='globalSqa']",
+        "Alllink":"//span[text()='All']",
+        "automationlink":"(//span[text()='All']//following::ul/li/div)[1]"
+
+    }
+
+}
