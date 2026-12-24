@@ -6,7 +6,8 @@
   "main": "index.js",
   "type": "module",
   "scripts": {
-    "reg": "npx playwright test tests/registration --project=chromium --headed"
+    "reg": "npx playwright test tests/registration --project=chromium --headed",
+    "exp": "npx playwright test tests/registration --project=chromium --headed"
   },
   "keywords": [],
   "author": "",

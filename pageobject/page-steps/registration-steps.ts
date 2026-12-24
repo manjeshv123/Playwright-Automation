@@ -54,7 +54,7 @@ export class registrationPage {
         //await this.webElement.selectCheckBox(registration.checkbox);
         await this.webElement.click(registration.checkbox);
         await this.webElement.click(registration.adrsFirstName);
-        await this.webElement.fill(registration.adrsFirstName, firstName);
+        //await this.webElement.fill(registration.adrsFirstName, firstName);
         await this.webElement.fill(registration.adrsLastName, lastName);
         await this.webElement.fill(registration.address1, address);
         await this.webElement.selectDropDownValue(registration.selectCountry, country);
