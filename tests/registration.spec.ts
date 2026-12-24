@@ -24,11 +24,11 @@ test('Verify that user can register successfully', async () => {
     //await regPage.clickCreateAccountButton();
 });
 
-test.skip('mouseHover',async () =>{
+test('mouseHover',async () =>{
     await regPage.mouseHover();
 })
 
-test.skip('Ifrmaes',async ({page}) =>{
+test('Ifrmaes',async ({page}) =>{
    await page.goto('https://www.globalsqa.com/demo-site/frames-and-windows/#Open%20New%20Tab');
     await regPage.handleIframe();
 });
