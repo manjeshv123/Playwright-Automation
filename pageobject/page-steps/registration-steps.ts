@@ -69,12 +69,12 @@ export class registrationPage {
 
     }
 
-    async mouseHover(){
+    /*async mouseHover(){
         await this.webElement.click(registration.homepage.homepagelink);
         await this.webElement.mouseHover(registration.homepage.addtocarthover);
         await this.webElement.click(registration.homepage.addtocart);
 
-    }
+    }*/
 
     async handleIframe(){
         await this.webElement.click(registration.iframe.iframelink);
