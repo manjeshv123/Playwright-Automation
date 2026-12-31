@@ -1,0 +1,25 @@
+Key,Name,Status,Precondition,Objective,Folder,Priority,Component,Labels,Owner,Estimated Time,Coverage (Issues),Coverage (Pages),Test Script (Step-by-Step) - Step,Test Script (Step-by-Step) - Test Data,Test Script (Step-by-Step) - Expected Result,Test Script (Plain Text),Test Script (BDD)
+CRM-T1,Verify the cookies consent pop-up is displayed on the login page. ,Draft,,,,Normal,,,712020:622f710d-00e9-417c-9029-6e1f7b252d08,,CRM-2,,"Launch the Creatio CRM application. 
+URL-<https://accounts.creatio.com/login/alm>",,User should be able to launch the application. ,,
+,,,,,,,,,,,,,Verify the cookies consent pop-up is displayed. ,,"Cookies consent pop-up should be displayed successfully with multiple 
+options to select. ",,
+,,,,,,,,,,,,,,,,,
+CRM-T2,Verify the message displayed in the cookies consent pop-up. ,Draft,,,,Normal,,,712020:622f710d-00e9-417c-9029-6e1f7b252d08,,CRM-2,,"Launch the Creatio CRM application. 
+URL-<https://accounts.creatio.com/login/alm>",,User should be able to launch the application. ,,
+,,,,,,,,,,,,,Verify the cookies consent pop-up is displayed. ,,"Cookies consent pop-up should be displayed successfully with multiple 
+options to select. ",,
+,,,,,,,,,,,,,Verify the message displayed in the cookies consent pop-up. ,,"The message should be displayed as below. 
+
+This website uses cookies
+We may use cookies and similar technologies to collect information about 
+the ways you interact with and use the website, to support and enhance 
+features and functionality, to monitor performance, to personalize content 
+and experiences, for marketing and analytics, and for other lawful 
+purposes. We also may share information about your use of our site with our 
+social media, advertising and analytics partners who may combine it with 
+other information that you’ve provided to them or that they’ve collected 
+from your use of their services. Please, see more details on the ""About"" 
+tab
+
+",,
+,,,,,,,,,,,,,,,,,

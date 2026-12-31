@@ -1,0 +1,30 @@
+{
+  "name": "playwright-tdd-framework",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "saucelab": "npx playwright test tests/ui/sauce --project=chromium --headed",
+    "ui": "npx playwright test tests/ui  --project=chromium  --headed",
+    "debug": "npx playwright test --project=chromium --headed --debug",
+    "api" :"npx playwright test tests/api --project=chromium",
+    "load" :"npx playwright test tests/load --project=chromium",
+    "ai" :"npx playwright test tests/ai --project=chromium",
+    "azure:execute": "node .github/agents/azure-test-execution-runner.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.65.0",
+    "@types/node": "^26.6.6"
+  },
+  "dependencies": {
+    "@types/pg": "^8.23.1",
+    "excel": "^1.0.1",
+    "pdf-parse-new": "^2.1.0",
+    "pg": "^8.23.1",
+    "xlsx": "^0.18.5"
+  }
+}

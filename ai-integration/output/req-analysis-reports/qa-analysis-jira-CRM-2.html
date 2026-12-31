@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>QA Requirement Analysis - CRM-2</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 24px; color: #222; }
+    h1, h2 { color: #17365d; }
+    table { border-collapse: collapse; width: 100%; margin: 10px 0 20px; }
+    th, td { border: 1px solid #bbb; padding: 8px; text-align: left; vertical-align: top; }
+    th { background: #d9eaf7; }
+    code { background: #f4f4f4; padding: 2px 4px; }
+  </style>
+</head>
+<body>
+  <h1>QA Requirement Analysis: CRM-2</h1>
+  <p><strong>Retrieval timestamp:</strong> 2026-12-15 09:55:26 +05:30</p>
+  <p><strong>Source:</strong> Jira | <strong>Project:</strong> CRM / Creatio CRM | <strong>Story:</strong> <a href="https://bharattechacademy11.atlassian.net/browse/CRM-2">CRM-2</a></p>
+
+  <h2>1. Story Metadata</h2>
+  <table>
+    <tr><th>Field</th><th>Value</th></tr>
+    <tr><td>Source</td><td>Jira</td></tr>
+    <tr><td>Project</td><td>Creatio CRM (CRM)</td></tr>
+    <tr><td>Story ID/key</td><td>CRM-2</td></tr>
+    <tr><td>Story title</td><td>Design and Implement Cookies consent with different options</td></tr>
+    <tr><td>Issue type</td><td>Story</td></tr>
+    <tr><td>Status</td><td>To Do</td></tr>
+    <tr><td>Priority</td><td>Medium</td></tr>
+    <tr><td>Severity</td><td>Not provided</td></tr>
+    <tr><td>Story points/estimate</td><td>3</td></tr>
+    <tr><td>Owner/assignee</td><td>Not provided / unassigned</td></tr>
+    <tr><td>Reporter</td><td>Bharath Tech Academy</td></tr>
+    <tr><td>Created</td><td>2026-12-06 06:01:11 UTC</td></tr>
+    <tr><td>Last updated</td><td>2026-12-06 06:11:05 UTC</td></tr>
+    <tr><td>Sprint</td><td>CRM Sprint 1 (active)</td></tr>
+    <tr><td>Labels</td><td>Not provided</td></tr>
+    <tr><td>Components</td><td>Not provided</td></tr>
+  </table>
+
+  <h2>2. Story Content</h2>
+  <h3>Business value / description</h3>
+  <p>As a user, when I open the login page, I want to see a cookies consent pop-up at the bottom of the login page so that I can review and manage cookie options before continuing.</p>
+  <p>The login page at <a href="https://accounts.creatio.com/login/alm">https://accounts.creatio.com/login/alm</a> should display a cookies consent banner below the login form. The banner should include the Creatio logo, the Cookiebot logo, the consent message, cookie option switches, a “Show details” link, and action buttons.</p>
+
+  <h3>Acceptance criteria</h3>
+  <ol>
+    <li>When a user opens the login page, a cookies pop-up is shown below the login form.</li>
+    <li>The pop-up includes the Creatio logo.</li>
+    <li>The pop-up includes the Cookiebot logo.</li>
+    <li>The pop-up displays: “This website uses cookies … Please, see more details on the "About" tab.”</li>
+    <li>The following switch buttons are shown: Necessary (disabled), Preferences, Statistics, and Marketing.</li>
+    <li>The user has a “Show details” hyperlink to expand the cookies consent.</li>
+    <li>The following buttons are shown: Allow all, Allow selection, and Deny.</li>
+    <li>When the user clicks any of the buttons, the pop-up is closed.</li>
+  </ol>
+
+  <h3>Business value</h3>
+  <p>Provides users with visible consent controls and a mechanism to manage cookie preferences before continuing.</p>
+  <h3>Dependencies/linked items</h3>
+  <p>Parent epic: <a href="https://bharattechacademy11.atlassian.net/browse/CRM-1">CRM-1 - User Login Experience</a>. No external Jira issue links were provided.</p>
+  <p>Subtasks: <a href="https://bharattechacademy11.atlassian.net/browse/CRM-17">CRM-17</a>, <a href="https://bharattechacademy11.atlassian.net/browse/CRM-18">CRM-18</a>, <a href="https://bharattechacademy11.atlassian.net/browse/CRM-19">CRM-19</a>.</p>
+  <h3>Notes/comments summary</h3>
+  <p>No Jira comments were provided. Two PNG attachments are associated with the story.</p>
+
+  <h2>3. Requirement Breakdown</h2>
+  <h3>What is this user story?</h3>
+  <p>A login-page cookie consent banner that presents branding, policy text, consent options, and controls.</p>
+  <h3>What needs to be developed?</h3>
+  <ul>
+    <li>Render the banner below the login form on initial page load.</li>
+    <li>Display Creatio and Cookiebot branding, consent text, switches, details link, and three action buttons.</li>
+    <li>Disable and prevent toggling the Necessary switch.</li>
+    <li>Implement details expansion and persistence/consent behavior.</li>
+    <li>Close the banner after Allow all, Allow selection, or Deny.</li>
+  </ul>
+  <h3>What needs to be tested?</h3>
+  <ul>
+    <li>Presence, visual placement, content, branding, and control states.</li>
+    <li>Selection behavior for all switch combinations and all action buttons.</li>
+    <li>Browser, responsive, accessibility, persistence, cookie, and negative-behavior scenarios.</li>
+  </ul>
+
+  <h2>4. QA Validation Checklist</h2>
+  <table>
+    <tr><th>Area</th><th>Point-by-point validation</th></tr>
+    <tr><td>Functional</td><td>Banner appears once below the login form; all logos, text, switches, details link, and buttons are visible; Necessary is disabled; action buttons close the banner.</td></tr>
+    <tr><td>Selection</td><td>Preferences, Statistics, and Marketing can be enabled and disabled independently; Allow all enables all optional categories; Allow selection persists selected choices; Deny records no optional consent.</td></tr>
+    <tr><td>Negative</td><td>Refresh alone does not reset a previously recorded choice unless the product requirement defines reset behavior; click outside or pressing no action does not close the banner unless specified; no action bypasses consent.</td></tr>
+    <tr><td>Boundary</td><td>Rapid repeated clicks, toggling switches repeatedly, very long consent text, narrow viewport, zoom, and missing cookie-storage availability are handled without UI or state corruption.</td></tr>
+    <tr><td>UI</td><td>Banner is below the login form, no overlap or horizontal clipping at supported breakpoints, branding renders correctly, text is readable, controls are keyboard accessible, focus and contrast meet applicable accessibility standards.</td></tr>
+    <tr><td>Data/API/DB</td><td>Verify consent payload/category values and persistence in browser storage or backend, based on the implemented integration. No API or database contract is provided in the story.</td></tr>
+  </table>
+
+  <h2>5. Test Scenarios And Coverage</h2>
+  <table>
+    <tr><th>ID</th><th>Scenario / expected behavior</th><th>Type</th><th>Regression</th></tr>
+    <tr><td>CRM2-S01</td><td>Open the login page: banner appears below the login form with all required elements. Functional/Sanity.</td><td>Smoke, Sanity, Functional</td><td>Yes</td></tr>
+    <tr><td>CRM2-S02</td><td>Verify Creatio and Cookiebot logos render and consent text matches the approved story text.</td><td>Functional</td><td>Yes</td></tr>
+    <tr><td>CRM2-S03</td><td>Necessary remains disabled; optional switches toggle independently.</td><td>Functional, Negative</td><td>Yes</td></tr>
+    <tr><td>CRM2-S04</td><td>Show details expands details and remains usable; collapse behavior is verified if implemented.</td><td>Functional</td><td>Yes</td></tr>
+    <tr><td>CRM2-S05</td><td>Allow all selects optional categories and closes the banner.</td><td>Functional</td><td>Yes</td></tr>
+    <tr><td>CRM2-S06</td><td>Allow selection saves only selected categories and closes the banner.</td><td>Functional, Regression</td><td>Yes</td></tr>
+    <tr><td>CRM2-S07</td><td>Deny closes the banner and does not enable optional categories.</td><td>Functional, Negative</td><td>Yes</td></tr>
+    <tr><td>CRM2-S08</td><td>Verify persisted choice survives refresh and revisiting, unless product behavior states otherwise.</td><td>Functional, Regression</td><td>Yes</td></tr>
+    <tr><td>CRM2-S09</td><td>Verify responsive layouts, zoom, keyboard navigation, focus, and contrast.</td><td>Sanity, Functional</td><td>Yes</td></tr>
+    <tr><td>CRM2-S10</td><td>Test browser/back-navigation and storage failures without leaking consent state or breaking login.</td><td>Negative, Regression</td><td>Yes</td></tr>
+  </table>
+
+  <h2>6. Priority, Severity, And Execution Strategy</h2>
+  <table>
+    <tr><th>Scenario</th><th>Priority</th><th>Severity/risk impact</th><th>Suggested order</th></tr>
+    <tr><td>S01-S03, S05-S07</td><td>P0</td><td>High: core consent behavior or login-page regression</td><td>1</td></tr>
+    <tr><td>S04, S08</td><td>P1</td><td>Medium: expanded details or persistence may be wrong</td><td>2</td></tr>
+    <tr><td>S09-S10</td><td>P1/P2</td><td>Medium: usability, accessibility, or resilient state risk</td><td>3</td></tr>
+  </table>
+
+  <h2>7. Effort And Estimation</h2>
+  <table>
+    <tr><th>Activity</th><th>Estimate</th><th>Assumption</th></tr>
+    <tr><td>Test design</td><td>3-4 hours</td><td>Test matrix and browser scope are clarified.</td></tr>
+    <tr><td>Automation</td><td>6-8 hours</td><td>One stable Playwright suite covers core consent flows and persistence.</td></tr>
+    <tr><td>Execution</td><td>2-3 hours</td><td>Manual smoke, responsive, and accessibility pass in one supported environment.</td></tr>
+    <tr><td>Total</td><td>11-15 hours</td><td>Excludes defect retesting and API/database testing not defined by the story.</td></tr>
+  </table>
+
+  <h2>8. Assumptions</h2>
+  <ul>
+    <li>“Show details” is expected to reveal additional consent details, but the detailed contents are not provided.</li>
+    <li>The consent choice persists for future page visits; exact duration and storage mechanism are not specified.</li>
+    <li>The target login page is reachable in the QA environment and Cookiebot can be tested.</li>
+    <li>Desktop Chromium is the initial automation target unless broader browser support is confirmed.</li>
+  </ul>
+
+  <h2>9. Questions For Product Owner</h2>
+  <ol>
+    <li>What exact text and layout are approved for the expanded “Show details” view?</li>
+    <li>How should Allow selection, Allow all, and Deny map to persisted consent categories and Cookiebot configuration?</li>
+    <li>For how long should consent remain stored, and what happens when consent expires or policy text changes?</li>
+    <li>Should the banner reappear after a page refresh before a choice is made, and where should that choice be stored?</li>
+    <li>Which browsers, operating systems, and viewport widths are supported?</li>
+    <li>What accessibility standard is applicable?</li>
+  </ol>
+
+  <h2>10. Risks</h2>
+  <table>
+    <tr><th>Risk</th><th>Impact</th><th>Mitigation</th></tr>
+    <tr><td>Consent behavior not integrated with Cookiebot</td><td>Incorrect cookies or privacy exposure</td><td>Verify generated cookie and consent-state requests; clarify integration contract.</td></tr>
+    <tr><td>Incomplete policy or details requirements</td><td>UI or legal-copy implementation may differ</td><td>Obtain approved copy and get PO sign-off.</td></tr>
+    <tr><td>Banner obscures login controls</td><td>User cannot complete login</td><td>Test supported viewport sizes and zoom.</td></tr>
+    <tr><td>Choice is not persisted</td><td>Repeated prompts and poor UX</td><td>Test refresh, revisit, expiry, and storage blocking.</td></tr>
+  </table>
+
+  <h2>11. Environment Requirements</h2>
+  <ul>
+    <li>QA/development deployment of <code>https://accounts.creatio.com/login/alm</code>.</li>
+    <li>Cookiebot or the application’s consent-management configuration enabled in the test environment.</li>
+    <li>Supported browsers and devices confirmed by the product team.</li>
+    <li>Browser developer tools and network inspection available for consent verification.</li>
+  </ul>
+
+  <h2>12. Test Data Strategy</h2>
+  <ul>
+    <li>Use clean test browser profiles and synthetic test accounts.</li>
+    <li>Use consent-state combinations: no choice, allow all, deny, and one/multiple optional categories.</li>
+    <li>Clear cookies/local storage before setup and clean up test consent state after each run.</li>
+    <li>Do not use production personal data or production consent records for testing.</li>
+  </ul>
+
+  <h2>13. Entry Criteria</h2>
+  <ul>
+    <li>Story is in a deployable build and QA environment is accessible.</li>
+    <li>Login page, Cookiebot integration, and consent copy are available.</li>
+    <li>Browser support, details behavior, persistence, and payload contract are clarified.</li>
+    <li>Required test accounts and clean browser profiles are available.</li>
+  </ul>
+
+  <h2>14. Exit Criteria</h2>
+  <ul>
+    <li>All P0 and P1 scenarios pass.</li>
+    <li>No open critical or high-severity defect remains.</li>
+    <li>Consent choices, persistence, and banner closure are verified.</li>
+    <li>Supported responsive and browser checks pass, or approved defects are documented.</li>
+  </ul>
+
+  <h2>15. Recommended Automation Scope</h2>
+  <h3>Automate now</h3>
+  <ul>
+    <li>Banner visibility and placement.</li>
+    <li>Required text and control presence.</li>
+    <li>Necessary switch disabled state.</li>
+    <li>Allow all, Allow selection, and Deny behavior.</li>
+    <li>Basic persistence across refresh/revisit.</li>
+  </ul>
+  <h3>Defer</h3>
+  <ul>
+    <li>Pixel-perfect visual comparison until stable baselines and supported viewports are approved.</li>
+    <li>Broad cross-browser matrix until browser support is confirmed.</li>
+    <li>Legal-compliance assertions until policy details and jurisdiction requirements are provided.</li>
+  </ul>
+</body>
+</html>

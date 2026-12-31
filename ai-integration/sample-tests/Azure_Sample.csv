@@ -1,0 +1,13 @@
+﻿ID,Work Item Type,Title,Test Step,Step Action,Step Expected,Area Path,Assigned To,State
+"22","Test Case","Verify the cookies consent pop-up is displayed on the login page.",,,,"CreatioCRM","Bharath Reddy K <bharattechacademy11@outlook.com>","Design"
+,,,"1","Launch the Chrome browser. ","Chrome browser should be launched successfully. ",,,
+,,,"2","Enter URL https://accounts.creatio.com/login/alm And launch the application. ","User should be able to launch the application successfully. ",,,
+,,,"3","Verify the cookies consent pop-up is displayed on the login page. ","Cookies consent pop-up should be successfully displayed. ",,,
+,,,"4",,,,,
+"23","Test Case","Verify the consent message displayed in the cookies pop-up.",,,,"CreatioCRM","Bharath Reddy K <bharattechacademy11@outlook.com>","Design"
+,,,"1","Launch the Chrome browser. ","Chrome browser should be launched successfully. ",,,
+,,,"2","Enter URL https://accounts.creatio.com/login/alm And launch the application. ","User should be able to launch the application successfully. ",,,
+,,,"3","Verify the cookies consent pop-up is displayed on the login page. ","Cookies consent pop-up should be successfully displayed. ",,,
+,,,"4","Verify the consent message displayed in the cookies pop-up. ","Consent message should be displayed as below. 
+
+",,,

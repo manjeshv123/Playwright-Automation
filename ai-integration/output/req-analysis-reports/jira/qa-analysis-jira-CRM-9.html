@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>QA Requirement Analysis - CRM-9</title>
+  <style>
+    :root { --primary:#17365d; --accent:#2f80ed; --success:#147d64; --warning:#a15c00; --danger:#b42318; --border:#d9e2ec; --text:#263238; --surface:#fff; --page:#f4f7fb; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:var(--page); color:var(--text); font:15px/1.55 "Segoe UI",Arial,sans-serif; }
+    .report-header { background:linear-gradient(120deg,#102a43,#1f5fa6); color:#fff; padding:32px max(24px,calc((100% - 1120px)/2)); }
+    .report-header h1 { margin:8px 0 4px; font-size:30px; }
+    .story-key { display:inline-block; background:#fff; color:#17365d; border-radius:999px; padding:4px 10px; font-weight:700; }
+    .report-container { max-width:1120px; margin:24px auto; padding:0 20px 40px; }
+    .metadata-grid,.summary-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(180px,1fr)); gap:14px; }
+    .metadata-card { background:var(--surface); border:1px solid var(--border); border-radius:10px; padding:14px; box-shadow:0 2px 8px rgba(16,42,67,.06); }
+    .metadata-card strong { display:block; color:#607d8b; font-size:12px; text-transform:uppercase; letter-spacing:.04em; }
+    .report-section { background:var(--surface); border:1px solid var(--border); border-radius:12px; margin-top:20px; padding:22px; box-shadow:0 3px 12px rgba(16,42,67,.07); }
+    .report-section h2 { margin-top:0; color:var(--primary); }
+    .section-number { color:var(--accent); }
+    .report-table { width:100%; border-collapse:collapse; margin-top:10px; }
+    .report-table th,.report-table td { border:1px solid var(--border); padding:9px; text-align:left; vertical-align:top; }
+    .report-table th { background:#edf4fb; color:#17365d; }
+    .callout { border-left:4px solid; border-radius:6px; padding:12px 14px; margin:10px 0; background:#f8fafc; }
+    .callout-info { border-color:var(--accent); } .callout-warning { border-color:var(--warning); } .callout-danger { border-color:var(--danger); } .callout-success { border-color:var(--success); }
+    .badge { display:inline-block; border-radius:999px; padding:3px 8px; font-weight:700; font-size:12px; background:#e8eef5; }
+    ul { padding-left:22px; }
+    @media (max-width:700px) { .report-header h1 { font-size:24px; } .report-container { padding:0 12px 30px; } .report-table { display:block; overflow-x:auto; } }
+  </style>
+</head>
+<body>
+  <header class="report-header">
+    <span class="story-key">CRM-9</span>
+    <h1>QA Requirement Analysis</h1>
+    <div>Login Form Validations for basic Login with user credentials</div>
+  </header>
+  <main class="report-container">
+    <div class="metadata-grid">
+      <div class="metadata-card"><strong>Source</strong>Jira</div>
+      <div class="metadata-card"><strong>Project</strong>CRM</div>
+      <div class="metadata-card"><strong>Status</strong>To Do</div>
+      <div class="metadata-card"><strong>Priority</strong>Medium</div>
+      <div class="metadata-card"><strong>Retrieval</strong>2026-12-23 20:36 +05:30</div>
+    </div>
+
+    <section class="report-section">
+      <h2><span class="section-number">1.</span> Story Metadata</h2>
+      <table class="report-table"><tbody>
+        <tr><th>Field</th><th>Value</th></tr>
+        <tr><td>Story key / issue ID</td><td>CRM-9 / 10044</td></tr>
+        <tr><td>Issue type</td><td>Story</td></tr>
+        <tr><td>Title</td><td>Login Form Validations for basic Login with user credentials</td></tr>
+        <tr><td>Status</td><td>To Do</td></tr>
+        <tr><td>Priority</td><td>Medium (story text lists High)</td></tr>
+        <tr><td>Story points</td><td>4 (field); 5 (description text)</td></tr>
+        <tr><td>Assignee</td><td>Unassigned</td></tr>
+        <tr><td>Reporter / creator</td><td>Manjesh</td></tr>
+        <tr><td>Created / updated</td><td>2026-09-16 09:51:31 / 2026-09-16 10:16:57 (Asia/Calcutta)</td></tr>
+        <tr><td>Sprint</td><td>Sprint 1 (future)</td></tr>
+        <tr><td>Labels / components / links</td><td>None recorded</td></tr>
+      </tbody></table>
+    </section>
+
+    <section class="report-section">
+      <h2><span class="section-number">2.</span> Requirement Summary</h2>
+      <p>As an existing user, the user should log in to a Creatio CRM account using a business email and password through a secure, well-designed form. The form should provide clear validation feedback for invalid email formats/domains, excessive email/password lengths, and invalid credentials.</p>
+    </section>
+
+    <section class="report-section">
+      <h2><span class="section-number">3.</span> Acceptance Criteria</h2>
+      <ol>
+        <li>Invalid email format or domain: highlight the Business Email field in red and show “Invalid email format”.</li>
+        <li>Email longer than 400 characters: highlight the Business Email field in red and show “Invalid email format”.</li>
+        <li>Password longer than 100 characters: highlight the Password field in red and show “Invalid value. Value must contain up to 100 characters”.</li>
+        <li>Invalid username/password: show “Invalid email or password” at the bottom of the page.</li>
+      </ol>
+    </section>
+
+    <section class="report-section">
+      <h2><span class="section-number">4.</span> Analysis and Gaps</h2>
+      <div class="callout callout-warning"><strong>Priority and estimate conflict:</strong> Jira priority is Medium, while story text says High; story points field is 4 and description text says 5.</div>
+      <div class="callout callout-info"><strong>Clarification needed:</strong> Define the allowed email format/domain rules and whether 400 is inclusive or exclusive. Confirm whether the 100-character password limit is inclusive.</div>
+      <div class="callout callout-info"><strong>Clarification needed:</strong> Specify exact field-level placement, styling, field clearing behavior, submit behavior, and whether client-side validation or server-side response text takes precedence.</div>
+      <div class="callout callout-danger"><strong>Security consideration:</strong> Username/password failures should not reveal whether the email or password specifically was invalid; confirm whether the requested generic message is approved.</div>
+      <div class="callout callout-info"><strong>Not specified:</strong> Valid-login success behavior, password masking/toggle, keyboard submission, localization, accessibility announcements, and rate limiting.</div>
+    </section>
+
+    <section class="report-section">
+      <h2><span class="section-number">5.</span> Test Scenario Summary</h2>
+      <table class="report-table">
+        <thead><tr><th>ID</th><th>Scenario</th><th>Priority</th><th>Expected result</th></tr></thead>
+        <tbody>
+          <tr><td>CRM-9-T01</td><td>Valid business email and password</td><td>P1</td><td>Login proceeds according to application success behavior (to be confirmed).</td></tr>
+          <tr><td>CRM-9-T02</td><td>Malformed email formats</td><td>P1</td><td>Red email field and “Invalid email format”.</td></tr>
+          <tr><td>CRM-9-T03</td><td>Disallowed/invalid domain</td><td>P1</td><td>Red email field and “Invalid email format”.</td></tr>
+          <tr><td>CRM-9-T04</td><td>Email length 400 and 401 characters</td><td>P1</td><td>Confirm boundary; &gt;400 should fail per criterion.</td></tr>
+          <tr><td>CRM-9-T05</td><td>Password length 100 and 101 characters</td><td>P1</td><td>Confirm boundary; &gt;100 should show the specified error.</td></tr>
+          <tr><td>CRM-9-T06</td><td>Valid email + invalid password</td><td>P1</td><td>Generic bottom-page “Invalid email or password” message.</td></tr>
+          <tr><td>CRM-9-T07</td><td>Invalid email + valid password</td><td>P1</td><td>Generic bottom-page “Invalid email or password” message.</td></tr>
+          <tr><td>CRM-9-T08</td><td>Empty required fields</td><td>P2</td><td>Required-field behavior clearly specified and no server submission.</td></tr>
+          <tr><td>CRM-9-T09</td><td>Keyboard submit and accessibility</td><td>P2</td><td>Predictable submission and accessible error announcement/focus.</td></tr>
+          <tr><td>CRM-9-T10</td><td>Repeated invalid attempts</td><td>P2</td><td>No lockout/rate-limit regression; behavior matches security policy.</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="report-section">
+      <h2><span class="section-number">6.</span> Risks and Entry/Exit Criteria</h2>
+      <h3>Execution priorities</h3>
+      <ul><li>P0: credentials handling and generic authentication failure.</li><li>P1: email/domain/length validation and password-length validation.</li><li>P2: usability, keyboard, accessibility, and edge cases.</li></ul>
+      <h3>Entry criteria</h3>
+      <ul><li>Creatio CRM login environment and test accounts are available.</li><li>Expected valid and invalid domain rules are confirmed.</li><li>Boundary and success behavior are agreed.</li></ul>
+      <h3>Exit criteria</h3>
+      <ul><li>All P0/P1 scenarios pass.</li><li>No open severity 1/2 defects affecting login or credential validation.</li><li>Requirement conflicts and clarifications are resolved or explicitly accepted.</li></ul>
+    </section>
+
+    <section class="report-section">
+      <h2><span class="section-number">7.</span> Assumptions and Traceability</h2>
+      <ul>
+        <li>CRM-9 is the Jira source issue and CRM-9 is in project CRM.</li>
+        <li>“Domain names” refers to the email domain portion and requires explicit allowed/disallowed domain rules.</li>
+        <li>No attachments or comments were returned for CRM-9.</li>
+      </ul>
+      <p><strong>Jira reference:</strong> <a href="https://manjeshvpw.atlassian.net/browse/CRM-9">https://manjeshvpw.atlassian.net/browse/CRM-9</a></p>
+    </section>
+  </main>
+</body>
+</html>

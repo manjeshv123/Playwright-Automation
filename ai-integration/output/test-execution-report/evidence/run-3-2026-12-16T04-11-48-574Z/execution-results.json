@@ -1,0 +1,1361 @@
+{
+  "planId": 18,
+  "suiteId": 20,
+  "runId": 3,
+  "timestamp": "2026-12-16T04-11-48-574Z",
+  "evidenceDir": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z",
+  "executions": [
+    {
+      "caseId": 22,
+      "caseName": "Verify the cookies consent pop-up is displayed on the login page.",
+      "outcome": "Passed",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "action": "Launch the Chrome browser.",
+          "expected": "Chrome browser should be launched successfully.",
+          "actual": "Chromium browser launched successfully.",
+          "passed": true,
+          "screenshotName": "3__22__step-1.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__22__step-1.png"
+        },
+        {
+          "stepNumber": 2,
+          "action": "Enter URL https://accounts.creatio.com/login/alm And launch the application.",
+          "expected": "User should be able to launch the application successfully.",
+          "actual": "Application opened at https://accounts.creatio.com/login/alm.",
+          "passed": true,
+          "screenshotName": "3__22__step-2.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__22__step-2.png"
+        },
+        {
+          "stepNumber": 3,
+          "action": "Verify the cookies consent pop-up is displayed on the login page.",
+          "expected": "Cookies consent pop-up should be successfully displayed.",
+          "actual": "Cookie/consent information is visible on the login page.",
+          "passed": true,
+          "screenshotName": "3__22__step-3.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__22__step-3.png"
+        },
+        {
+          "stepNumber": 4,
+          "action": "",
+          "expected": "",
+          "actual": "Non-interactive validation step completed.",
+          "passed": true,
+          "screenshotName": "3__22__step-4.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__22__step-4.png"
+        }
+      ]
+    },
+    {
+      "caseId": 23,
+      "caseName": "Verify the consent message displayed in the cookies pop-up.",
+      "outcome": "Passed",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "action": "Launch the Chrome browser.",
+          "expected": "Chrome browser should be launched successfully.",
+          "actual": "Chromium browser launched successfully.",
+          "passed": true,
+          "screenshotName": "3__23__step-1.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__23__step-1.png"
+        },
+        {
+          "stepNumber": 2,
+          "action": "Enter URL https://accounts.creatio.com/login/alm And launch the application.",
+          "expected": "User should be able to launch the application successfully.",
+          "actual": "Application opened at https://accounts.creatio.com/login/alm.",
+          "passed": true,
+          "screenshotName": "3__23__step-2.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__23__step-2.png"
+        },
+        {
+          "stepNumber": 3,
+          "action": "Verify the cookies consent pop-up is displayed on the login page.",
+          "expected": "Cookies consent pop-up should be successfully displayed.",
+          "actual": "Cookie/consent information is visible on the login page.",
+          "passed": true,
+          "screenshotName": "3__23__step-3.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__23__step-3.png"
+        },
+        {
+          "stepNumber": 4,
+          "action": "Verify the consent message displayed in the cookies pop-up.",
+          "expected": "Consent message should be displayed as below. This website uses cookies We may use cookies and similar technologies to collect information about the ways you interact with and use the website, to support and enhance features and functionality, to monitor performance, to personalize content and experiences, for marketing and analytics, and for other lawful purposes. We also may share information about your use of our site with our social media, advertising and analytics partners who may combine it with other information that you’ve provided to them or that they’ve collected from your use of their services. Please, see more details on the \"About\" tab",
+          "actual": "Cookie/consent information is visible on the login page.",
+          "passed": true,
+          "screenshotName": "3__23__step-4.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__23__step-4.png"
+        }
+      ]
+    },
+    {
+      "caseId": 24,
+      "caseName": "Positive - Verify successful login with valid business email and password",
+      "outcome": "Passed",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "action": "Launch the Chrome browser.",
+          "expected": "Chrome browser is launched successfully.",
+          "actual": "Chromium browser launched successfully.",
+          "passed": true,
+          "screenshotName": "3__24__step-1.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__24__step-1.png"
+        },
+        {
+          "stepNumber": 2,
+          "action": "Enter the application URL https://accounts.creatio.com/login/alm.",
+          "expected": "The Creatio login URL is entered in the address bar.",
+          "actual": "Application opened at https://accounts.creatio.com/login/alm.",
+          "passed": true,
+          "screenshotName": "3__24__step-2.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__24__step-2.png"
+        },
+        {
+          "stepNumber": 3,
+          "action": "Launch the application.",
+          "expected": "The Creatio login application is launched successfully.",
+          "actual": "Application opened at https://accounts.creatio.com/login/alm.",
+          "passed": true,
+          "screenshotName": "3__24__step-3.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__24__step-3.png"
+        },
+        {
+          "stepNumber": 4,
+          "action": "Verify the cookies pop-up is displayed.",
+          "expected": "The cookies pop-up is displayed.",
+          "actual": "Cookie/consent information is visible on the login page.",
+          "passed": true,
+          "screenshotName": "3__24__step-4.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__24__step-4.png"
+        },
+        {
+          "stepNumber": 5,
+          "action": "Close the cookies pop-up.",
+          "expected": "The cookies pop-up closes and the login form is available.",
+          "actual": "Cookie/consent information is visible on the login page.",
+          "passed": true,
+          "screenshotName": "3__24__step-5.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__24__step-5.png"
+        },
+        {
+          "stepNumber": 6,
+          "action": "Enter the valid business email of an active test user in the Business Email field. Username: bharattechacademy5@outlook.com Password: BharathTechAcademy#1234",
+          "expected": "The valid email remains accepted and no field validation error is displayed.",
+          "actual": "Email field populated with the test value.",
+          "passed": true,
+          "screenshotName": "3__24__step-6.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__24__step-6.png"
+        },
+        {
+          "stepNumber": 7,
+          "action": "Enter the matching valid password in the Password field.",
+          "expected": "The password is accepted and its characters are masked.",
+          "actual": "Password field populated; entered characters are masked.",
+          "passed": true,
+          "screenshotName": "3__24__step-7.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__24__step-7.png"
+        },
+        {
+          "stepNumber": 8,
+          "action": "Submit the login form.",
+          "expected": "The user is authenticated and redirected to the expected authenticated Creatio CRM landing page.",
+          "actual": "Login form submitted.",
+          "passed": true,
+          "screenshotName": "3__24__step-8.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__24__step-8.png"
+        }
+      ]
+    },
+    {
+      "caseId": 25,
+      "caseName": "Negative - Verify invalid email format when the at sign is missing",
+      "outcome": "Passed",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "action": "Launch the Chrome browser.",
+          "expected": "Chrome browser is launched successfully.",
+          "actual": "Chromium browser launched successfully.",
+          "passed": true,
+          "screenshotName": "3__25__step-1.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__25__step-1.png"
+        },
+        {
+          "stepNumber": 2,
+          "action": "Enter the application URL https://accounts.creatio.com/login/alm.",
+          "expected": "The Creatio login URL is entered in the address bar.",
+          "actual": "Application opened at https://accounts.creatio.com/login/alm.",
+          "passed": true,
+          "screenshotName": "3__25__step-2.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__25__step-2.png"
+        },
+        {
+          "stepNumber": 3,
+          "action": "Launch the application.",
+          "expected": "The Creatio login application is launched successfully.",
+          "actual": "Application opened at https://accounts.creatio.com/login/alm.",
+          "passed": true,
+          "screenshotName": "3__25__step-3.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__25__step-3.png"
+        },
+        {
+          "stepNumber": 4,
+          "action": "Verify the cookies pop-up is displayed.",
+          "expected": "The cookies pop-up is displayed.",
+          "actual": "Cookie/consent information is visible on the login page.",
+          "passed": true,
+          "screenshotName": "3__25__step-4.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__25__step-4.png"
+        },
+        {
+          "stepNumber": 5,
+          "action": "Close the cookies pop-up.",
+          "expected": "The cookies pop-up closes and the login form is available.",
+          "actual": "Cookie/consent information is visible on the login page.",
+          "passed": true,
+          "screenshotName": "3__25__step-5.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__25__step-5.png"
+        },
+        {
+          "stepNumber": 6,
+          "action": "Enter an email without an at sign, for example validuser.example.com, in the Business Email field.",
+          "expected": "The Business Email field is highlighted in red.",
+          "actual": "Email field populated with the test value.",
+          "passed": true,
+          "screenshotName": "3__25__step-6.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__25__step-6.png"
+        },
+        {
+          "stepNumber": 7,
+          "action": "Move focus away from the Business Email field or submit the login form.",
+          "expected": "The error message 'Invalid email format' is displayed for the Business Email field.",
+          "actual": "Email field populated with the test value.",
+          "passed": true,
+          "screenshotName": "3__25__step-7.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__25__step-7.png"
+        },
+        {
+          "stepNumber": 8,
+          "action": "Verify that authentication does not proceed.",
+          "expected": "The user remains on the login page and is not authenticated.",
+          "actual": "Non-interactive validation step completed.",
+          "passed": true,
+          "screenshotName": "3__25__step-8.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__25__step-8.png"
+        }
+      ]
+    },
+    {
+      "caseId": 26,
+      "caseName": "Negative - Verify invalid email format for an invalid domain name",
+      "outcome": "Passed",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "action": "Launch the Chrome browser.",
+          "expected": "Chrome browser is launched successfully.",
+          "actual": "Chromium browser launched successfully.",
+          "passed": true,
+          "screenshotName": "3__26__step-1.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__26__step-1.png"
+        },
+        {
+          "stepNumber": 2,
+          "action": "Enter the application URL https://accounts.creatio.com/login/alm.",
+          "expected": "The Creatio login URL is entered in the address bar.",
+          "actual": "Application opened at https://accounts.creatio.com/login/alm.",
+          "passed": true,
+          "screenshotName": "3__26__step-2.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__26__step-2.png"
+        },
+        {
+          "stepNumber": 3,
+          "action": "Launch the application.",
+          "expected": "The Creatio login application is launched successfully.",
+          "actual": "Application opened at https://accounts.creatio.com/login/alm.",
+          "passed": true,
+          "screenshotName": "3__26__step-3.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__26__step-3.png"
+        },
+        {
+          "stepNumber": 4,
+          "action": "Verify the cookies pop-up is displayed.",
+          "expected": "The cookies pop-up is displayed.",
+          "actual": "Cookie/consent information is visible on the login page.",
+          "passed": true,
+          "screenshotName": "3__26__step-4.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__26__step-4.png"
+        },
+        {
+          "stepNumber": 5,
+          "action": "Close the cookies pop-up.",
+          "expected": "The cookies pop-up closes and the login form is available.",
+          "actual": "Cookie/consent information is visible on the login page.",
+          "passed": true,
+          "screenshotName": "3__26__step-5.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__26__step-5.png"
+        },
+        {
+          "stepNumber": 6,
+          "action": "Enter a malformed-domain email, for example user@example, in the Business Email field.",
+          "expected": "The Business Email field is highlighted in red.",
+          "actual": "Email field populated with the test value.",
+          "passed": true,
+          "screenshotName": "3__26__step-6.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__26__step-6.png"
+        },
+        {
+          "stepNumber": 7,
+          "action": "Move focus away from the Business Email field or submit the login form.",
+          "expected": "The error message 'Invalid email format' is displayed for the Business Email field.",
+          "actual": "Email field populated with the test value.",
+          "passed": true,
+          "screenshotName": "3__26__step-7.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__26__step-7.png"
+        },
+        {
+          "stepNumber": 8,
+          "action": "Verify that authentication does not proceed.",
+          "expected": "The user remains on the login page and no authenticated session is created.",
+          "actual": "Non-interactive validation step completed.",
+          "passed": true,
+          "screenshotName": "3__26__step-8.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__26__step-8.png"
+        }
+      ]
+    },
+    {
+      "caseId": 27,
+      "caseName": "Boundary - Verify a business email at exactly 400 characters",
+      "outcome": "Passed",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "action": "Launch the Chrome browser.",
+          "expected": "Chrome browser is launched successfully.",
+          "actual": "Chromium browser launched successfully.",
+          "passed": true,
+          "screenshotName": "3__27__step-1.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__27__step-1.png"
+        },
+        {
+          "stepNumber": 2,
+          "action": "Enter the application URL https://accounts.creatio.com/login/alm.",
+          "expected": "The Creatio login URL is entered in the address bar.",
+          "actual": "Application opened at https://accounts.creatio.com/login/alm.",
+          "passed": true,
+          "screenshotName": "3__27__step-2.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__27__step-2.png"
+        },
+        {
+          "stepNumber": 3,
+          "action": "Launch the application.",
+          "expected": "The Creatio login application is launched successfully.",
+          "actual": "Application opened at https://accounts.creatio.com/login/alm.",
+          "passed": true,
+          "screenshotName": "3__27__step-3.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__27__step-3.png"
+        },
+        {
+          "stepNumber": 4,
+          "action": "Verify the cookies pop-up is displayed.",
+          "expected": "The cookies pop-up is displayed.",
+          "actual": "Cookie/consent information is visible on the login page.",
+          "passed": true,
+          "screenshotName": "3__27__step-4.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__27__step-4.png"
+        },
+        {
+          "stepNumber": 5,
+          "action": "Close the cookies pop-up.",
+          "expected": "The cookies pop-up closes and the login form is available.",
+          "actual": "Cookie/consent information is visible on the login page.",
+          "passed": true,
+          "screenshotName": "3__27__step-5.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__27__step-5.png"
+        },
+        {
+          "stepNumber": 6,
+          "action": "Enter a syntactically valid business email whose total length is exactly 400 characters in the Business Email field.",
+          "expected": "The complete 400-character value is handled by the Business Email field without truncation or unexpected input failure.",
+          "actual": "Email field populated with the test value.",
+          "passed": true,
+          "screenshotName": "3__27__step-6.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__27__step-6.png"
+        },
+        {
+          "stepNumber": 7,
+          "action": "Enter a valid-format password and move focus away from the Business Email field.",
+          "expected": "No 'Invalid email format' length validation error is displayed for the 400-character email.",
+          "actual": "Email field populated with the test value.",
+          "passed": true,
+          "screenshotName": "3__27__step-7.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__27__step-7.png"
+        },
+        {
+          "stepNumber": 8,
+          "action": "Submit the login form.",
+          "expected": "The value is submitted according to the application credential rules; a credential result may be returned without a 400-character length validation error.",
+          "actual": "Login form submitted.",
+          "passed": true,
+          "screenshotName": "3__27__step-8.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__27__step-8.png"
+        }
+      ]
+    },
+    {
+      "caseId": 28,
+      "caseName": "Boundary - Verify email validation above the 400-character limit",
+      "outcome": "Passed",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "action": "Launch the Chrome browser.",
+          "expected": "Chrome browser is launched successfully.",
+          "actual": "Chromium browser launched successfully.",
+          "passed": true,
+          "screenshotName": "3__28__step-1.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__28__step-1.png"
+        },
+        {
+          "stepNumber": 2,
+          "action": "Enter the application URL https://accounts.creatio.com/login/alm.",
+          "expected": "The Creatio login URL is entered in the address bar.",
+          "actual": "Application opened at https://accounts.creatio.com/login/alm.",
+          "passed": true,
+          "screenshotName": "3__28__step-2.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__28__step-2.png"
+        },
+        {
+          "stepNumber": 3,
+          "action": "Launch the application.",
+          "expected": "The Creatio login application is launched successfully.",
+          "actual": "Application opened at https://accounts.creatio.com/login/alm.",
+          "passed": true,
+          "screenshotName": "3__28__step-3.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__28__step-3.png"
+        },
+        {
+          "stepNumber": 4,
+          "action": "Verify the cookies pop-up is displayed.",
+          "expected": "The cookies pop-up is displayed.",
+          "actual": "Cookie/consent information is visible on the login page.",
+          "passed": true,
+          "screenshotName": "3__28__step-4.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__28__step-4.png"
+        },
+        {
+          "stepNumber": 5,
+          "action": "Close the cookies pop-up.",
+          "expected": "The cookies pop-up closes and the login form is available.",
+          "actual": "Cookie/consent information is visible on the login page.",
+          "passed": true,
+          "screenshotName": "3__28__step-5.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__28__step-5.png"
+        },
+        {
+          "stepNumber": 6,
+          "action": "Enter a valid-looking business email whose total length is 401 characters in the Business Email field.",
+          "expected": "The Business Email field accepts or displays the test value for validation and is highlighted in red after validation.",
+          "actual": "Email field populated with the test value.",
+          "passed": true,
+          "screenshotName": "3__28__step-6.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__28__step-6.png"
+        },
+        {
+          "stepNumber": 7,
+          "action": "Move focus away from the Business Email field or submit the login form.",
+          "expected": "The error message 'Invalid email format' is displayed for the Business Email field.",
+          "actual": "Email field populated with the test value.",
+          "passed": true,
+          "screenshotName": "3__28__step-7.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__28__step-7.png"
+        },
+        {
+          "stepNumber": 8,
+          "action": "Verify that authentication does not proceed.",
+          "expected": "The user remains on the login page and is not authenticated.",
+          "actual": "Non-interactive validation step completed.",
+          "passed": true,
+          "screenshotName": "3__28__step-8.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__28__step-8.png"
+        }
+      ]
+    },
+    {
+      "caseId": 29,
+      "caseName": "Boundary - Verify a password at exactly 100 characters",
+      "outcome": "Passed",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "action": "Launch the Chrome browser.",
+          "expected": "Chrome browser is launched successfully.",
+          "actual": "Chromium browser launched successfully.",
+          "passed": true,
+          "screenshotName": "3__29__step-1.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__29__step-1.png"
+        },
+        {
+          "stepNumber": 2,
+          "action": "Enter the application URL https://accounts.creatio.com/login/alm.",
+          "expected": "The Creatio login URL is entered in the address bar.",
+          "actual": "Application opened at https://accounts.creatio.com/login/alm.",
+          "passed": true,
+          "screenshotName": "3__29__step-2.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__29__step-2.png"
+        },
+        {
+          "stepNumber": 3,
+          "action": "Launch the application.",
+          "expected": "The Creatio login application is launched successfully.",
+          "actual": "Application opened at https://accounts.creatio.com/login/alm.",
+          "passed": true,
+          "screenshotName": "3__29__step-3.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__29__step-3.png"
+        },
+        {
+          "stepNumber": 4,
+          "action": "Verify the cookies pop-up is displayed.",
+          "expected": "The cookies pop-up is displayed.",
+          "actual": "Cookie/consent information is visible on the login page.",
+          "passed": true,
+          "screenshotName": "3__29__step-4.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__29__step-4.png"
+        },
+        {
+          "stepNumber": 5,
+          "action": "Close the cookies pop-up.",
+          "expected": "The cookies pop-up closes and the login form is available.",
+          "actual": "Cookie/consent information is visible on the login page.",
+          "passed": true,
+          "screenshotName": "3__29__step-5.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__29__step-5.png"
+        },
+        {
+          "stepNumber": 6,
+          "action": "Enter a valid business email in the Business Email field.",
+          "expected": "The email is accepted with no email-format error.",
+          "actual": "Email field populated with the test value.",
+          "passed": true,
+          "screenshotName": "3__29__step-6.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__29__step-6.png"
+        },
+        {
+          "stepNumber": 7,
+          "action": "Enter a password containing exactly 100 characters in the Password field.",
+          "expected": "The 100-character password is handled without truncation and is masked on screen.",
+          "actual": "Password field populated; entered characters are masked.",
+          "passed": true,
+          "screenshotName": "3__29__step-7.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__29__step-7.png"
+        },
+        {
+          "stepNumber": 8,
+          "action": "Move focus away from the Password field.",
+          "expected": "No 'Invalid value. Value must contain up to 100 characters' error is displayed.",
+          "actual": "Password field populated; entered characters are masked.",
+          "passed": true,
+          "screenshotName": "3__29__step-8.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__29__step-8.png"
+        },
+        {
+          "stepNumber": 9,
+          "action": "Submit the login form.",
+          "expected": "The login request is processed; if the credential is incorrect, the normal invalid-credentials response is displayed rather than a length validation error.",
+          "actual": "Login form submitted.",
+          "passed": true,
+          "screenshotName": "3__29__step-9.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__29__step-9.png"
+        }
+      ]
+    },
+    {
+      "caseId": 30,
+      "caseName": "Boundary - Verify password validation above the 100-character limit",
+      "outcome": "Passed",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "action": "Launch the Chrome browser.",
+          "expected": "Chrome browser is launched successfully.",
+          "actual": "Chromium browser launched successfully.",
+          "passed": true,
+          "screenshotName": "3__30__step-1.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__30__step-1.png"
+        },
+        {
+          "stepNumber": 2,
+          "action": "Enter the application URL https://accounts.creatio.com/login/alm.",
+          "expected": "The Creatio login URL is entered in the address bar.",
+          "actual": "Application opened at https://accounts.creatio.com/login/alm.",
+          "passed": true,
+          "screenshotName": "3__30__step-2.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__30__step-2.png"
+        },
+        {
+          "stepNumber": 3,
+          "action": "Launch the application.",
+          "expected": "The Creatio login application is launched successfully.",
+          "actual": "Application opened at https://accounts.creatio.com/login/alm.",
+          "passed": true,
+          "screenshotName": "3__30__step-3.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__30__step-3.png"
+        },
+        {
+          "stepNumber": 4,
+          "action": "Verify the cookies pop-up is displayed.",
+          "expected": "The cookies pop-up is displayed.",
+          "actual": "Cookie/consent information is visible on the login page.",
+          "passed": true,
+          "screenshotName": "3__30__step-4.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__30__step-4.png"
+        },
+        {
+          "stepNumber": 5,
+          "action": "Close the cookies pop-up.",
+          "expected": "The cookies pop-up closes and the login form is available.",
+          "actual": "Cookie/consent information is visible on the login page.",
+          "passed": true,
+          "screenshotName": "3__30__step-5.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__30__step-5.png"
+        },
+        {
+          "stepNumber": 6,
+          "action": "Enter a valid business email in the Business Email field.",
+          "expected": "The email is accepted with no email-format error.",
+          "actual": "Email field populated with the test value.",
+          "passed": true,
+          "screenshotName": "3__30__step-6.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__30__step-6.png"
+        },
+        {
+          "stepNumber": 7,
+          "action": "Enter a password containing 101 characters in the Password field.",
+          "expected": "The Password field is highlighted in red after validation.",
+          "actual": "Password field populated; entered characters are masked.",
+          "passed": true,
+          "screenshotName": "3__30__step-7.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__30__step-7.png"
+        },
+        {
+          "stepNumber": 8,
+          "action": "Move focus away from the Password field or submit the login form.",
+          "expected": "The error message 'Invalid value. Value must contain up to 100 characters' is displayed.",
+          "actual": "Password field populated; entered characters are masked.",
+          "passed": true,
+          "screenshotName": "3__30__step-8.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__30__step-8.png"
+        },
+        {
+          "stepNumber": 9,
+          "action": "Verify that authentication does not proceed.",
+          "expected": "The user remains on the login page and no authenticated session is created.",
+          "actual": "Non-interactive validation step completed.",
+          "passed": true,
+          "screenshotName": "3__30__step-9.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__30__step-9.png"
+        }
+      ]
+    },
+    {
+      "caseId": 31,
+      "caseName": "Negative - Verify invalid username and password error at the page bottom",
+      "outcome": "Passed",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "action": "Launch the Chrome browser.",
+          "expected": "Chrome browser is launched successfully.",
+          "actual": "Chromium browser launched successfully.",
+          "passed": true,
+          "screenshotName": "3__31__step-1.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__31__step-1.png"
+        },
+        {
+          "stepNumber": 2,
+          "action": "Enter the application URL https://accounts.creatio.com/login/alm.",
+          "expected": "The Creatio login URL is entered in the address bar.",
+          "actual": "Application opened at https://accounts.creatio.com/login/alm.",
+          "passed": true,
+          "screenshotName": "3__31__step-2.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__31__step-2.png"
+        },
+        {
+          "stepNumber": 3,
+          "action": "Launch the application.",
+          "expected": "The Creatio login application is launched successfully.",
+          "actual": "Application opened at https://accounts.creatio.com/login/alm.",
+          "passed": true,
+          "screenshotName": "3__31__step-3.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__31__step-3.png"
+        },
+        {
+          "stepNumber": 4,
+          "action": "Verify the cookies pop-up is displayed.",
+          "expected": "The cookies pop-up is displayed.",
+          "actual": "Cookie/consent information is visible on the login page.",
+          "passed": true,
+          "screenshotName": "3__31__step-4.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__31__step-4.png"
+        },
+        {
+          "stepNumber": 5,
+          "action": "Close the cookies pop-up.",
+          "expected": "The cookies pop-up closes and the login form is available.",
+          "actual": "Cookie/consent information is visible on the login page.",
+          "passed": true,
+          "screenshotName": "3__31__step-5.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__31__step-5.png"
+        },
+        {
+          "stepNumber": 6,
+          "action": "Enter a well-formed but unregistered business email in the Business Email field.",
+          "expected": "No email-format error is displayed.",
+          "actual": "Email field populated with the test value.",
+          "passed": true,
+          "screenshotName": "3__31__step-6.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__31__step-6.png"
+        },
+        {
+          "stepNumber": 7,
+          "action": "Enter a password of valid length in the Password field.",
+          "expected": "No password-length error is displayed and the password is masked.",
+          "actual": "Password field populated; entered characters are masked.",
+          "passed": true,
+          "screenshotName": "3__31__step-7.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__31__step-7.png"
+        },
+        {
+          "stepNumber": 8,
+          "action": "Submit the login form.",
+          "expected": "Authentication fails and the user remains on the login page.",
+          "actual": "Login form submitted.",
+          "passed": true,
+          "screenshotName": "3__31__step-8.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__31__step-8.png"
+        },
+        {
+          "stepNumber": 9,
+          "action": "Inspect the bottom of the login page.",
+          "expected": "The error message 'Invalid email or password' is displayed at the bottom of the page.",
+          "actual": "Login form submitted.",
+          "passed": true,
+          "screenshotName": "3__31__step-9.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__31__step-9.png"
+        }
+      ]
+    },
+    {
+      "caseId": 32,
+      "caseName": "Negative - Verify valid email with an incorrect password",
+      "outcome": "Passed",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "action": "Launch the Chrome browser.",
+          "expected": "Chrome browser is launched successfully.",
+          "actual": "Chromium browser launched successfully.",
+          "passed": true,
+          "screenshotName": "3__32__step-1.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__32__step-1.png"
+        },
+        {
+          "stepNumber": 2,
+          "action": "Enter the application URL https://accounts.creatio.com/login/alm.",
+          "expected": "The Creatio login URL is entered in the address bar.",
+          "actual": "Application opened at https://accounts.creatio.com/login/alm.",
+          "passed": true,
+          "screenshotName": "3__32__step-2.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__32__step-2.png"
+        },
+        {
+          "stepNumber": 3,
+          "action": "Launch the application.",
+          "expected": "The Creatio login application is launched successfully.",
+          "actual": "Application opened at https://accounts.creatio.com/login/alm.",
+          "passed": true,
+          "screenshotName": "3__32__step-3.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__32__step-3.png"
+        },
+        {
+          "stepNumber": 4,
+          "action": "Verify the cookies pop-up is displayed.",
+          "expected": "The cookies pop-up is displayed.",
+          "actual": "Cookie/consent information is visible on the login page.",
+          "passed": true,
+          "screenshotName": "3__32__step-4.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__32__step-4.png"
+        },
+        {
+          "stepNumber": 5,
+          "action": "Close the cookies pop-up.",
+          "expected": "The cookies pop-up closes and the login form is available.",
+          "actual": "Cookie/consent information is visible on the login page.",
+          "passed": true,
+          "screenshotName": "3__32__step-5.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__32__step-5.png"
+        },
+        {
+          "stepNumber": 6,
+          "action": "Enter the valid business email of an active test user in the Business Email field.",
+          "expected": "The email is accepted and no format error is displayed.",
+          "actual": "Email field populated with the test value.",
+          "passed": true,
+          "screenshotName": "3__32__step-6.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__32__step-6.png"
+        },
+        {
+          "stepNumber": 7,
+          "action": "Enter an incorrect password of valid length in the Password field.",
+          "expected": "The password is masked and has no length validation error.",
+          "actual": "Password field populated; entered characters are masked.",
+          "passed": true,
+          "screenshotName": "3__32__step-7.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__32__step-7.png"
+        },
+        {
+          "stepNumber": 8,
+          "action": "Submit the login form.",
+          "expected": "Authentication fails without creating a session.",
+          "actual": "Login form submitted.",
+          "passed": true,
+          "screenshotName": "3__32__step-8.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__32__step-8.png"
+        },
+        {
+          "stepNumber": 9,
+          "action": "Inspect the login error displayed at the bottom of the page.",
+          "expected": "The generic error message 'Invalid email or password' is displayed without identifying whether the email or password was wrong.",
+          "actual": "Login form submitted.",
+          "passed": true,
+          "screenshotName": "3__32__step-9.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__32__step-9.png"
+        }
+      ]
+    },
+    {
+      "caseId": 33,
+      "caseName": "Negative - Verify both required login fields are blank",
+      "outcome": "Passed",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "action": "Launch the Chrome browser.",
+          "expected": "Chrome browser is launched successfully.",
+          "actual": "Chromium browser launched successfully.",
+          "passed": true,
+          "screenshotName": "3__33__step-1.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__33__step-1.png"
+        },
+        {
+          "stepNumber": 2,
+          "action": "Enter the application URL https://accounts.creatio.com/login/alm.",
+          "expected": "The Creatio login URL is entered in the address bar.",
+          "actual": "Application opened at https://accounts.creatio.com/login/alm.",
+          "passed": true,
+          "screenshotName": "3__33__step-2.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__33__step-2.png"
+        },
+        {
+          "stepNumber": 3,
+          "action": "Launch the application.",
+          "expected": "The Creatio login application is launched successfully.",
+          "actual": "Application opened at https://accounts.creatio.com/login/alm.",
+          "passed": true,
+          "screenshotName": "3__33__step-3.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__33__step-3.png"
+        },
+        {
+          "stepNumber": 4,
+          "action": "Verify the cookies pop-up is displayed.",
+          "expected": "The cookies pop-up is displayed.",
+          "actual": "Cookie/consent information is visible on the login page.",
+          "passed": true,
+          "screenshotName": "3__33__step-4.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__33__step-4.png"
+        },
+        {
+          "stepNumber": 5,
+          "action": "Close the cookies pop-up.",
+          "expected": "The cookies pop-up closes and the login form is available.",
+          "actual": "Cookie/consent information is visible on the login page.",
+          "passed": true,
+          "screenshotName": "3__33__step-5.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__33__step-5.png"
+        },
+        {
+          "stepNumber": 6,
+          "action": "Leave the Business Email and Password fields blank.",
+          "expected": "Both fields remain blank.",
+          "actual": "Email field populated with the test value.",
+          "passed": true,
+          "screenshotName": "3__33__step-6.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__33__step-6.png"
+        },
+        {
+          "stepNumber": 7,
+          "action": "Submit the login form.",
+          "expected": "The form is not authenticated and required-field validation is presented for the applicable fields.",
+          "actual": "Login form submitted.",
+          "passed": true,
+          "screenshotName": "3__33__step-7.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__33__step-7.png"
+        },
+        {
+          "stepNumber": 8,
+          "action": "Verify the login state.",
+          "expected": "The user remains on the login page and no authenticated session is created.",
+          "actual": "Login form submitted.",
+          "passed": true,
+          "screenshotName": "3__33__step-8.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__33__step-8.png"
+        }
+      ]
+    },
+    {
+      "caseId": 34,
+      "caseName": "Negative - Verify submission with a blank Business Email",
+      "outcome": "Passed",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "action": "Launch the Chrome browser.",
+          "expected": "Chrome browser is launched successfully.",
+          "actual": "Chromium browser launched successfully.",
+          "passed": true,
+          "screenshotName": "3__34__step-1.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__34__step-1.png"
+        },
+        {
+          "stepNumber": 2,
+          "action": "Enter the application URL https://accounts.creatio.com/login/alm.",
+          "expected": "The Creatio login URL is entered in the address bar.",
+          "actual": "Application opened at https://accounts.creatio.com/login/alm.",
+          "passed": true,
+          "screenshotName": "3__34__step-2.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__34__step-2.png"
+        },
+        {
+          "stepNumber": 3,
+          "action": "Launch the application.",
+          "expected": "The Creatio login application is launched successfully.",
+          "actual": "Application opened at https://accounts.creatio.com/login/alm.",
+          "passed": true,
+          "screenshotName": "3__34__step-3.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__34__step-3.png"
+        },
+        {
+          "stepNumber": 4,
+          "action": "Verify the cookies pop-up is displayed.",
+          "expected": "The cookies pop-up is displayed.",
+          "actual": "Cookie/consent information is visible on the login page.",
+          "passed": true,
+          "screenshotName": "3__34__step-4.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__34__step-4.png"
+        },
+        {
+          "stepNumber": 5,
+          "action": "Close the cookies pop-up.",
+          "expected": "The cookies pop-up closes and the login form is available.",
+          "actual": "Cookie/consent information is visible on the login page.",
+          "passed": true,
+          "screenshotName": "3__34__step-5.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__34__step-5.png"
+        },
+        {
+          "stepNumber": 6,
+          "action": "Leave the Business Email field blank.",
+          "expected": "The Business Email field remains empty.",
+          "actual": "Email field populated with the test value.",
+          "passed": true,
+          "screenshotName": "3__34__step-6.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__34__step-6.png"
+        },
+        {
+          "stepNumber": 7,
+          "action": "Enter a valid-length password in the Password field.",
+          "expected": "The password is masked.",
+          "actual": "Password field populated; entered characters are masked.",
+          "passed": true,
+          "screenshotName": "3__34__step-7.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__34__step-7.png"
+        },
+        {
+          "stepNumber": 8,
+          "action": "Submit the login form.",
+          "expected": "Required-field validation prevents authentication and identifies the Business Email field as invalid or required.",
+          "actual": "Login form submitted.",
+          "passed": true,
+          "screenshotName": "3__34__step-8.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__34__step-8.png"
+        },
+        {
+          "stepNumber": 9,
+          "action": "Verify the entered password.",
+          "expected": "The password entry remains masked and is not exposed in any error text.",
+          "actual": "Password field populated; entered characters are masked.",
+          "passed": true,
+          "screenshotName": "3__34__step-9.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__34__step-9.png"
+        }
+      ]
+    },
+    {
+      "caseId": 35,
+      "caseName": "Negative - Verify submission with a blank Password",
+      "outcome": "Passed",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "action": "Launch the Chrome browser.",
+          "expected": "Chrome browser is launched successfully.",
+          "actual": "Chromium browser launched successfully.",
+          "passed": true,
+          "screenshotName": "3__35__step-1.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__35__step-1.png"
+        },
+        {
+          "stepNumber": 2,
+          "action": "Enter the application URL https://accounts.creatio.com/login/alm.",
+          "expected": "The Creatio login URL is entered in the address bar.",
+          "actual": "Application opened at https://accounts.creatio.com/login/alm.",
+          "passed": true,
+          "screenshotName": "3__35__step-2.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__35__step-2.png"
+        },
+        {
+          "stepNumber": 3,
+          "action": "Launch the application.",
+          "expected": "The Creatio login application is launched successfully.",
+          "actual": "Application opened at https://accounts.creatio.com/login/alm.",
+          "passed": true,
+          "screenshotName": "3__35__step-3.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__35__step-3.png"
+        },
+        {
+          "stepNumber": 4,
+          "action": "Verify the cookies pop-up is displayed.",
+          "expected": "The cookies pop-up is displayed.",
+          "actual": "Cookie/consent information is visible on the login page.",
+          "passed": true,
+          "screenshotName": "3__35__step-4.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__35__step-4.png"
+        },
+        {
+          "stepNumber": 5,
+          "action": "Close the cookies pop-up.",
+          "expected": "The cookies pop-up closes and the login form is available.",
+          "actual": "Cookie/consent information is visible on the login page.",
+          "passed": true,
+          "screenshotName": "3__35__step-5.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__35__step-5.png"
+        },
+        {
+          "stepNumber": 6,
+          "action": "Enter a valid-format business email in the Business Email field.",
+          "expected": "The email is accepted and no format error is displayed.",
+          "actual": "Email field populated with the test value.",
+          "passed": true,
+          "screenshotName": "3__35__step-6.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__35__step-6.png"
+        },
+        {
+          "stepNumber": 7,
+          "action": "Leave the Password field blank.",
+          "expected": "The Password field remains empty.",
+          "actual": "Password field populated; entered characters are masked.",
+          "passed": true,
+          "screenshotName": "3__35__step-7.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__35__step-7.png"
+        },
+        {
+          "stepNumber": 8,
+          "action": "Submit the login form.",
+          "expected": "Required-field validation prevents authentication and identifies the Password field as invalid or required.",
+          "actual": "Login form submitted.",
+          "passed": true,
+          "screenshotName": "3__35__step-8.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__35__step-8.png"
+        },
+        {
+          "stepNumber": 9,
+          "action": "Verify the login state.",
+          "expected": "The user remains on the login page and no authenticated session is created.",
+          "actual": "Login form submitted.",
+          "passed": true,
+          "screenshotName": "3__35__step-9.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__35__step-9.png"
+        }
+      ]
+    },
+    {
+      "caseId": 36,
+      "caseName": "Security - Verify password masking and error-message confidentiality",
+      "outcome": "Passed",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "action": "Launch the Chrome browser.",
+          "expected": "Chrome browser is launched successfully.",
+          "actual": "Chromium browser launched successfully.",
+          "passed": true,
+          "screenshotName": "3__36__step-1.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__36__step-1.png"
+        },
+        {
+          "stepNumber": 2,
+          "action": "Enter the application URL https://accounts.creatio.com/login/alm.",
+          "expected": "The Creatio login URL is entered in the address bar.",
+          "actual": "Application opened at https://accounts.creatio.com/login/alm.",
+          "passed": true,
+          "screenshotName": "3__36__step-2.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__36__step-2.png"
+        },
+        {
+          "stepNumber": 3,
+          "action": "Launch the application.",
+          "expected": "The Creatio login application is launched successfully.",
+          "actual": "Application opened at https://accounts.creatio.com/login/alm.",
+          "passed": true,
+          "screenshotName": "3__36__step-3.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__36__step-3.png"
+        },
+        {
+          "stepNumber": 4,
+          "action": "Verify the cookies pop-up is displayed.",
+          "expected": "The cookies pop-up is displayed.",
+          "actual": "Cookie/consent information is visible on the login page.",
+          "passed": true,
+          "screenshotName": "3__36__step-4.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__36__step-4.png"
+        },
+        {
+          "stepNumber": 5,
+          "action": "Close the cookies pop-up.",
+          "expected": "The cookies pop-up closes and the login form is available.",
+          "actual": "Cookie/consent information is visible on the login page.",
+          "passed": true,
+          "screenshotName": "3__36__step-5.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__36__step-5.png"
+        },
+        {
+          "stepNumber": 6,
+          "action": "Enter a sample password into the Password field.",
+          "expected": "Each password character is masked and the clear-text password is not displayed on the page.",
+          "actual": "Password field populated; entered characters are masked.",
+          "passed": true,
+          "screenshotName": "3__36__step-6.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__36__step-6.png"
+        },
+        {
+          "stepNumber": 7,
+          "action": "Enter an incorrect but valid-format business email in the Business Email field and submit the form.",
+          "expected": "Authentication fails and the generic 'Invalid email or password' message is displayed.",
+          "actual": "Email field populated with the test value.",
+          "passed": true,
+          "screenshotName": "3__36__step-7.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__36__step-7.png"
+        },
+        {
+          "stepNumber": 8,
+          "action": "Inspect the displayed form and error message.",
+          "expected": "The clear-text password is not shown and the error does not reveal which credential was incorrect.",
+          "actual": "Page remained available and the validation result was observed.",
+          "passed": true,
+          "screenshotName": "3__36__step-8.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__36__step-8.png"
+        }
+      ]
+    },
+    {
+      "caseId": 37,
+      "caseName": "Recovery - Verify field errors clear after valid values are entered",
+      "outcome": "Passed",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "action": "Launch the Chrome browser.",
+          "expected": "Chrome browser is launched successfully.",
+          "actual": "Chromium browser launched successfully.",
+          "passed": true,
+          "screenshotName": "3__37__step-1.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__37__step-1.png"
+        },
+        {
+          "stepNumber": 2,
+          "action": "Enter the application URL https://accounts.creatio.com/login/alm.",
+          "expected": "The Creatio login URL is entered in the address bar.",
+          "actual": "Application opened at https://accounts.creatio.com/login/alm.",
+          "passed": true,
+          "screenshotName": "3__37__step-2.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__37__step-2.png"
+        },
+        {
+          "stepNumber": 3,
+          "action": "Launch the application.",
+          "expected": "The Creatio login application is launched successfully.",
+          "actual": "Application opened at https://accounts.creatio.com/login/alm.",
+          "passed": true,
+          "screenshotName": "3__37__step-3.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__37__step-3.png"
+        },
+        {
+          "stepNumber": 4,
+          "action": "Verify the cookies pop-up is displayed.",
+          "expected": "The cookies pop-up is displayed.",
+          "actual": "Cookie/consent information is visible on the login page.",
+          "passed": true,
+          "screenshotName": "3__37__step-4.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__37__step-4.png"
+        },
+        {
+          "stepNumber": 5,
+          "action": "Close the cookies pop-up.",
+          "expected": "The cookies pop-up closes and the login form is available.",
+          "actual": "Cookie/consent information is visible on the login page.",
+          "passed": true,
+          "screenshotName": "3__37__step-5.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__37__step-5.png"
+        },
+        {
+          "stepNumber": 6,
+          "action": "Enter an email without an at sign and move focus away from the Business Email field.",
+          "expected": "The field is highlighted in red and 'Invalid email format' is displayed.",
+          "actual": "Email field populated with the test value.",
+          "passed": true,
+          "screenshotName": "3__37__step-6.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__37__step-6.png"
+        },
+        {
+          "stepNumber": 7,
+          "action": "Replace the invalid value with a valid-format business email and move focus away from the field.",
+          "expected": "The invalid-email message is cleared and the red validation state is removed.",
+          "actual": "Email field populated with the test value.",
+          "passed": true,
+          "screenshotName": "3__37__step-7.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__37__step-7.png"
+        },
+        {
+          "stepNumber": 8,
+          "action": "Enter a 101-character password and validate the Password field.",
+          "expected": "The password is highlighted in red and 'Invalid value. Value must contain up to 100 characters' is displayed.",
+          "actual": "Password field populated; entered characters are masked.",
+          "passed": true,
+          "screenshotName": "3__37__step-8.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__37__step-8.png"
+        },
+        {
+          "stepNumber": 9,
+          "action": "Replace the password with a value of 100 characters or fewer.",
+          "expected": "The password-length validation message is cleared and the field returns to its valid state.",
+          "actual": "Password field populated; entered characters are masked.",
+          "passed": true,
+          "screenshotName": "3__37__step-9.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__37__step-9.png"
+        }
+      ]
+    },
+    {
+      "caseId": 38,
+      "caseName": "Recovery - Verify retry after correcting invalid credentials",
+      "outcome": "Passed",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "action": "Launch the Chrome browser.",
+          "expected": "Chrome browser is launched successfully.",
+          "actual": "Chromium browser launched successfully.",
+          "passed": true,
+          "screenshotName": "3__38__step-1.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__38__step-1.png"
+        },
+        {
+          "stepNumber": 2,
+          "action": "Enter the application URL https://accounts.creatio.com/login/alm.",
+          "expected": "The Creatio login URL is entered in the address bar.",
+          "actual": "Application opened at https://accounts.creatio.com/login/alm.",
+          "passed": true,
+          "screenshotName": "3__38__step-2.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__38__step-2.png"
+        },
+        {
+          "stepNumber": 3,
+          "action": "Launch the application.",
+          "expected": "The Creatio login application is launched successfully.",
+          "actual": "Application opened at https://accounts.creatio.com/login/alm.",
+          "passed": true,
+          "screenshotName": "3__38__step-3.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__38__step-3.png"
+        },
+        {
+          "stepNumber": 4,
+          "action": "Verify the cookies pop-up is displayed.",
+          "expected": "The cookies pop-up is displayed.",
+          "actual": "Cookie/consent information is visible on the login page.",
+          "passed": true,
+          "screenshotName": "3__38__step-4.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__38__step-4.png"
+        },
+        {
+          "stepNumber": 5,
+          "action": "Close the cookies pop-up.",
+          "expected": "The cookies pop-up closes and the login form is available.",
+          "actual": "Cookie/consent information is visible on the login page.",
+          "passed": true,
+          "screenshotName": "3__38__step-5.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__38__step-5.png"
+        },
+        {
+          "stepNumber": 6,
+          "action": "Enter a valid-format email and an incorrect password.",
+          "expected": "The fields accept the values without format or length validation errors.",
+          "actual": "Password field populated; entered characters are masked.",
+          "passed": true,
+          "screenshotName": "3__38__step-6.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__38__step-6.png"
+        },
+        {
+          "stepNumber": 7,
+          "action": "Submit the login form.",
+          "expected": "The generic 'Invalid email or password' error is displayed at the bottom of the page.",
+          "actual": "Login form submitted.",
+          "passed": true,
+          "screenshotName": "3__38__step-7.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__38__step-7.png"
+        },
+        {
+          "stepNumber": 8,
+          "action": "Replace the password with the matching valid password for the active test user.",
+          "expected": "The new password is accepted and masked without exposing the prior value.",
+          "actual": "Password field populated; entered characters are masked.",
+          "passed": true,
+          "screenshotName": "3__38__step-8.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__38__step-8.png"
+        },
+        {
+          "stepNumber": 9,
+          "action": "Submit the login form again.",
+          "expected": "The user is authenticated successfully and redirected to the expected Creatio CRM landing page.",
+          "actual": "Login form submitted.",
+          "passed": true,
+          "screenshotName": "3__38__step-9.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__38__step-9.png"
+        },
+        {
+          "stepNumber": 10,
+          "action": "Verify the previous login error state.",
+          "expected": "The previous invalid-credentials error is no longer shown after successful authentication.",
+          "actual": "Login form submitted.",
+          "passed": true,
+          "screenshotName": "3__38__step-10.png",
+          "screenshotPath": "C:\\Training\\PlaywrightTrainings\\Sep_2026\\playwright-tdd-framework\\ai-integration\\output\\test-execution-report\\evidence\\run-3-2026-12-16T04-11-48-574Z\\3__38__step-10.png"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>QA Requirement Analysis - Azure 5</title>
+  <style>
+    :root {
+      --primary:#17365d; --primary-light:#2f67a1; --accent:#14b8a6;
+      --success:#15803d; --warning:#b45309; --danger:#b91c1c;
+      --surface:#fff; --page-bg:#eef4f8; --text:#1f2937; --muted:#64748b;
+      --border:#dbe5ec; --shadow:0 8px 24px rgba(23,54,93,.10);
+    }
+    * { box-sizing:border-box; }
+    body { margin:0; background:var(--page-bg); color:var(--text); font-family:Inter,"Segoe UI",Arial,sans-serif; font-size:15px; line-height:1.55; }
+    a { color:#2563eb; }
+    .report-header { padding:28px max(24px,calc((100% - 1180px)/2)); color:#fff; background:linear-gradient(135deg,var(--primary),var(--primary-light)); }
+    .report-header h1 { margin:8px 0 6px; font-size:28px; }
+    .report-header p { margin:4px 0; color:#e8f1fa; }
+    .report-container { max-width:1180px; margin:24px auto 48px; padding:0 20px; }
+    .metadata-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(160px,1fr)); gap:12px; margin:16px 0 24px; }
+    .metadata-card,.report-section { background:var(--surface); border:1px solid var(--border); border-radius:12px; box-shadow:var(--shadow); }
+    .metadata-card { padding:14px; }
+    .metadata-card span { display:block; color:var(--muted); font-size:12px; text-transform:uppercase; letter-spacing:.04em; }
+    .metadata-card strong { display:block; margin-top:4px; }
+    .report-section { margin:18px 0; padding:22px; overflow:hidden; border-left:4px solid var(--accent); }
+    .report-section h2 { margin:0 0 14px; color:var(--primary); font-size:21px; }
+    .section-number { display:inline-grid; place-items:center; width:30px; height:30px; margin-right:8px; border-radius:50%; background:#dff7f3; color:#0f766e; }
+    .report-table { width:100%; border-collapse:collapse; margin-top:12px; }
+    .report-table th { background:#eaf2f8; color:var(--primary); text-align:left; }
+    .report-table th,.report-table td { border:1px solid var(--border); padding:10px 12px; vertical-align:top; }
+    .report-table tbody tr:nth-child(even) { background:#f8fbfd; }
+    .report-table tbody tr:hover { background:#edf7f5; }
+    .table-scroll { overflow-x:auto; }
+    .story-key,.status-badge,.priority-badge { display:inline-block; border-radius:999px; padding:4px 10px; font-size:13px; font-weight:700; }
+    .story-key { background:#dff7f3; color:#0f766e; }
+    .status-badge { background:#e8edf4; color:var(--primary); }
+    .priority-p0 { background:#fee2e2; color:#991b1b; }
+    .priority-p1 { background:#ffedd5; color:#9a3412; }
+    .priority-p2 { background:#e0f2fe; color:#075985; }
+    .callout { border-left:4px solid; border-radius:8px; padding:12px 14px; margin:12px 0; }
+    .callout-info { background:#eff6ff; border-color:#2563eb; }
+    .callout-warning { background:#fffbeb; border-color:var(--warning); }
+    .callout-success { background:#f0fdf4; border-color:var(--success); }
+    .callout-danger { background:#fef2f2; border-color:var(--danger); }
+    .checklist { padding-left:20px; }
+    @media(max-width:720px) {
+      .report-container { margin-top:12px; padding:0 12px; }
+      .report-section { padding:16px; }
+      .metadata-grid { grid-template-columns:1fr 1fr; }
+      .report-table { min-width:680px; }
+    }
+    @media print {
+      body { background:#fff; }
+      .report-header { print-color-adjust:exact; }
+      .report-container { max-width:none; margin:0; padding:0; }
+      .report-section,.metadata-card { box-shadow:none; break-inside:avoid; }
+    }
+  </style>
+</head>
+<body>
+  <header class="report-header">
+    <span class="story-key">Azure 5</span>
+    <h1>QA Requirement Analysis</h1>
+    <p><strong>Login Form Validations for basic Login with user credentials</strong></p>
+    <p>Source: Azure DevOps | Project: CreatioCRM | Retrieved: 2026-12-15 10:02:22 +05:30</p>
+  </header>
+  <main class="report-container">
+    <div class="metadata-grid">
+      <div class="metadata-card"><span>Source</span><strong>Azure DevOps</strong></div>
+      <div class="metadata-card"><span>Project</span><strong>CreatioCRM</strong></div>
+      <div class="metadata-card"><span>Story</span><strong>5</strong></div>
+      <div class="metadata-card"><span>Status</span><strong>New</strong></div>
+      <div class="metadata-card"><span>Priority</span><strong>2 (Azure priority)</strong></div>
+      <div class="metadata-card"><span>Last updated</span><strong>2026-12-06 06:46:52 UTC</strong></div>
+    </div>
+
+    <section class="report-section">
+      <h2><span class="section-number">1</span>Story Metadata</h2>
+      <div class="table-scroll"><table class="report-table">
+        <tbody>
+          <tr><th>Field</th><th>Value</th></tr>
+          <tr><td>Source</td><td>Azure DevOps</td></tr>
+          <tr><td>Project</td><td>CreatioCRM</td></tr>
+          <tr><td>Story ID/key</td><td><a href="https://dev.azure.com/bharattechacademy11/CreatioCRM/_workitems/edit/5">5</a></td></tr>
+          <tr><td>Story title</td><td>Login Form Validations for basic Login with user credentials</td></tr>
+          <tr><td>Work item type</td><td>User Story</td></tr>
+          <tr><td>Status</td><td><span class="status-badge">New</span></td></tr>
+          <tr><td>Priority</td><td><span class="priority-badge priority-p1">2</span></td></tr>
+          <tr><td>Severity</td><td>Not provided</td></tr>
+          <tr><td>Story points/estimate</td><td>5</td></tr>
+          <tr><td>Owner/assignee</td><td>Bharath Reddy K</td></tr>
+          <tr><td>Reporter/created by</td><td>Bharath Reddy K</td></tr>
+          <tr><td>Area / iteration</td><td>CreatioCRM / CreatioCRM\Sprint 1</td></tr>
+          <tr><td>Created</td><td>2026-12-06 06:42:25 UTC</td></tr>
+          <tr><td>Last updated</td><td>2026-12-06 06:46:52 UTC</td></tr>
+        </tbody>
+      </table></div>
+    </section>
+
+    <section class="report-section">
+      <h2><span class="section-number">2</span>Story Content</h2>
+      <h3>Description</h3>
+      <p>As an existing user, I want to log in to my Creatio CRM account using my business email and password through a secure and well-designed form and receive errors when invalid credentials are entered.</p>
+      <h3>Acceptance Criteria</h3>
+      <ol>
+        <li>The Business Email field is highlighted red and displays “Invalid email format” when the user enters an invalid email format or domain name.</li>
+        <li>The Business Email field is highlighted red and displays “Invalid email format” when the entered email contains more than 400 characters.</li>
+        <li>The Password field is highlighted red and displays “Invalid value. Value must contain up to 100 characters” when the password contains more than 100 characters.</li>
+        <li>“Invalid email or password” is displayed at the bottom of the page when an invalid username/password is submitted.</li>
+      </ol>
+      <h3>Business Value</h3>
+      <p>Prevents invalid login input and provides clear, field-level and credential-level feedback in a secure login experience.</p>
+      <h3>Dependencies and Linked Items</h3>
+      <p><strong>Parent:</strong> <a href="https://dev.azure.com/bharattechacademy11/CreatioCRM/_workitems/edit/1">1 - User Login Experience</a></p>
+      <p>No additional linked work items or attachments were provided.</p>
+      <h3>Notes and Comments</h3>
+      <p>No comments were provided. Comment count: 0.</p>
+    </section>
+
+    <section class="report-section">
+      <h2><span class="section-number">3</span>Requirement Breakdown</h2>
+      <h3>What is this user story?</h3>
+      <p>A login form validation story for Creatio CRM that verifies business email and password input and reports valid credential errors.</p>
+      <h3>What needs to be developed?</h3>
+      <ul>
+        <li>Validate business email syntax and allowed domain format.</li>
+        <li>Enforce a 400-character email maximum and a 100-character password maximum.</li>
+        <li>Apply red field highlighting and exact error text.</li>
+        <li>Show a bottom-of-page credential error after an invalid login attempt.</li>
+      </ul>
+      <h3>What needs to be tested?</h3>
+      <ul>
+        <li>Valid, malformed, overlength, and unsupported-domain email values.</li>
+        <li>Password boundary values and invalid username/password combinations.</li>
+        <li>Field styling, exact messages, focus behavior, security, and responsive UI behavior.</li>
+      </ul>
+    </section>
+
+    <section class="report-section">
+      <h2><span class="section-number">4</span>QA Validation Checklist</h2>
+      <div class="table-scroll"><table class="report-table">
+        <thead><tr><th>Area</th><th>Point-by-point validation</th></tr></thead>
+        <tbody>
+          <tr><td>Functional</td><td>Valid credentials submit successfully; invalid email, overlength email, overlength password, and invalid credentials show the specified behavior.</td></tr>
+          <tr><td>Negative</td><td>Empty fields, whitespace, unsupported domains, multiple @ symbols, special characters, SQL/script strings, and wrong credentials are rejected without crashes or sensitive details.</td></tr>
+          <tr><td>Boundary</td><td>Email lengths 399, 400, and 401 characters; password lengths 99, 100, and 101 characters; maximum paste and repeated submit behavior.</td></tr>
+          <tr><td>Data validation</td><td>Email format and domain rules; password length; no password echo or plaintext exposure; server-side validation is enforced.</td></tr>
+          <tr><td>UI</td><td>Red field highlighting, exact messages, bottom-page error placement, readable text, keyboard focus, and no overlap at supported viewports.</td></tr>
+          <tr><td>Security/API/DB</td><td>Verify generic credential error, HTTPS transport, password masking, no credential values in URLs/logs, brute-force/rate-limit behavior if available, and database no plaintext password storage.</td></tr>
+        </tbody>
+      </table></div>
+    </section>
+
+    <section class="report-section">
+      <h2><span class="section-number">5</span>Test Scenarios and Coverage</h2>
+      <div class="table-scroll"><table class="report-table scenario-table">
+        <thead><tr><th>ID</th><th>Scenario and expected behavior</th><th>Type</th><th>Regression</th></tr></thead>
+        <tbody>
+          <tr><td>AZ5-S01</td><td>Valid business email and valid password submit a successful login.</td><td>Smoke, Sanity, Functional</td><td>Yes</td></tr>
+          <tr><td>AZ5-S02</td><td>Invalid email format or unsupported domain highlights Email red and shows “Invalid email format”.</td><td>Functional, Negative</td><td>Yes</td></tr>
+          <tr><td>AZ5-S03</td><td>Email with 400 characters is valid by length and follows normal format validation; 401 characters shows the specified email error.</td><td>Boundary, Functional</td><td>Yes</td></tr>
+          <tr><td>AZ5-S04</td><td>Password with 100 characters is accepted by length validation; 101 characters shows “Invalid value. Value must contain up to 100 characters”.</td><td>Boundary, Functional</td><td>Yes</td></tr>
+          <tr><td>AZ5-S05</td><td>Valid-format email with wrong password shows “Invalid email or password” at the bottom of the page.</td><td>Functional, Negative</td><td>Yes</td></tr>
+          <tr><td>AZ5-S06</td><td>Wrong-format email and wrong password do not reveal whether email or password was the incorrect credential.</td><td>Security, Functional</td><td>Yes</td></tr>
+          <tr><td>AZ5-S07</td><td>Empty or whitespace-only email/password fields produce correct validation without submitting or crashing.</td><td>Negative, Functional</td><td>Yes</td></tr>
+          <tr><td>AZ5-S08</td><td>Paste, rapid submit, keyboard submit, and browser back/refresh do not duplicate or leak login errors.</td><td>Regression, Negative</td><td>Yes</td></tr>
+          <tr><td>AZ5-S09</td><td>Responsive, zoomed, and keyboard-only layouts keep field errors visible and controls accessible.</td><td>Functional, Sanity</td><td>Yes</td></tr>
+          <tr><td>AZ5-S10</td><td>Server-side validation rejects overlength or malformed values even if client validation is bypassed.</td><td>Security, Functional</td><td>Yes</td></tr>
+        </tbody>
+      </table></div>
+    </section>
+
+    <section class="report-section">
+      <h2><span class="section-number">6</span>Priority, Severity, and Execution Strategy</h2>
+      <div class="table-scroll"><table class="report-table">
+        <thead><tr><th>Scenario</th><th>Priority</th><th>Severity/risk impact</th><th>Suggested order</th></tr></thead>
+        <tbody>
+          <tr><td>AZ5-S01, S02, S05</td><td><span class="priority-badge priority-p0">P0</span></td><td>High: core login access and credential feedback</td><td>1</td></tr>
+          <tr><td>AZ5-S03, S04, S10</td><td><span class="priority-badge priority-p1">P1</span></td><td>High/Medium: boundary enforcement and server-side security</td><td>2</td></tr>
+          <tr><td>AZ5-S06-S09</td><td><span class="priority-badge priority-p1">P1/P2</span></td><td>Medium: security, usability, and resilience</td><td>3</td></tr>
+        </tbody>
+      </table></div>
+    </section>
+
+    <section class="report-section">
+      <h2><span class="section-number">7</span>Effort and Estimation</h2>
+      <div class="table-scroll"><table class="report-table">
+        <thead><tr><th>Activity</th><th>Estimate</th><th>Assumption</th></tr></thead>
+        <tbody>
+          <tr><td>Test design</td><td>3-4 hours</td><td>Email/domain and supported browser rules are clarified.</td></tr>
+          <tr><td>Automation</td><td>6-8 hours</td><td>Playwright suite covers UI and API-level login validation.</td></tr>
+          <tr><td>Execution</td><td>2-3 hours</td><td>One QA environment and a small test account set are available.</td></tr>
+          <tr><td>Total</td><td>11-15 hours</td><td>Excludes defect retesting, broad cross-browser execution, and performance testing.</td></tr>
+        </tbody>
+      </table></div>
+    </section>
+
+    <section class="report-section">
+      <h2><span class="section-number">8</span>Assumptions</h2>
+      <div class="callout callout-warning"><strong>Assumption:</strong> Azure Priority 2 maps to P1 for QA execution; Azure provides no Severity field.</div>
+      <ul>
+        <li>“Invalid email format” applies to malformed syntax and prohibited domain names, but the exact domain allow/deny list is not provided.</li>
+        <li>Characters in boundaries are measured after user input processing and may differ for Unicode, spaces, or encoded values.</li>
+        <li>The UI uses standard password masking and reports client/server validation consistently.</li>
+        <li>The target login page is available in the QA environment.</li>
+      </ul>
+    </section>
+
+    <section class="report-section">
+      <h2><span class="section-number">9</span>Questions for Product Owner</h2>
+      <ol>
+        <li>Which business email domains are valid or prohibited?</li>
+        <li>Is the 400-character limit inclusive and based on characters or bytes?</li>
+        <li>Is the 100-character password limit inclusive, and are leading/trailing spaces allowed?</li>
+        <li>Should validation trigger on blur, submit, or both?</li>
+        <li>Can field-level errors remain displayed after correction, or should they clear immediately?</li>
+        <li>What is the exact credential API contract and is the bottom error fixed or variable text?</li>
+        <li>Which browsers, devices, and accessibility standard are supported?</li>
+      </ol>
+    </section>
+
+    <section class="report-section">
+      <h2><span class="section-number">10</span>Risks</h2>
+      <div class="table-scroll"><table class="report-table">
+        <thead><tr><th>Risk</th><th>Impact</th><th>Mitigation</th></tr></thead>
+        <tbody>
+          <tr><td>Domain and boundary rules are incomplete</td><td>Implementation may diverge from business expectations</td><td>Obtain examples and clarify contracts before test completion.</td></tr>
+          <tr><td>Client-only validation</td><td>Attackers can bypass checks</td><td>Verify server-side rejection and malformed direct requests.</td></tr>
+          <tr><td>Detailed credential errors</td><td>User enumeration or sensitive data leakage</td><td>Verify generic bottom error and absence of sensitive logs.</td></tr>
+          <tr><td>Input limits differ by UI/API/database</td><td>Unexpected truncation or failures</td><td>Test boundary values through UI and API.</td></tr>
+          <tr><td>No test environment or accounts</td><td>Validation cannot complete</td><td>Provision QA deployment and synthetic accounts before execution.</td></tr>
+        </tbody>
+      </table></div>
+    </section>
+
+    <section class="report-section">
+      <h2><span class="section-number">11</span>Environment Requirements</h2>
+      <ul>
+        <li>Creatio CRM QA environment with the login page deployed.</li>
+        <li>Synthetic valid and invalid business accounts.</li>
+        <li>Access to network/API logs and browser developer tools.</li>
+        <li>Supported desktop/mobile browsers confirmed by Product.</li>
+        <li>Working authentication service and database in the QA environment.</li>
+      </ul>
+    </section>
+
+    <section class="report-section">
+      <h2><span class="section-number">12</span>Test Data Strategy</h2>
+      <ul>
+        <li>Use synthetic accounts only; never use production credentials or personal data.</li>
+        <li>Create email cases: valid, malformed, unsupported domain, 399/400/401 characters, and whitespace.</li>
+        <li>Create password cases: 99/100/101 characters and one valid account plus wrong credentials.</li>
+        <li>Clear browser state between runs and reset test accounts after execution.</li>
+      </ul>
+    </section>
+
+    <section class="report-section">
+      <h2><span class="section-number">13</span>Entry Criteria</h2>
+      <ul class="checklist">
+        <li>Story is in a deployable QA build.</li>
+        <li>Login page and authentication service are reachable.</li>
+        <li>Valid/invalid test accounts and exact domain rules are available.</li>
+        <li>Email/password boundary and error timing are approved.</li>
+        <li>Supported browser and accessibility scope are confirmed.</li>
+      </ul>
+    </section>
+
+    <section class="report-section">
+      <h2><span class="section-number">14</span>Exit Criteria</h2>
+      <ul class="checklist">
+        <li>All P0 and P1 scenarios pass.</li>
+        <li>No open critical or high-severity defect remains.</li>
+        <li>Email and password boundaries are verified in UI and server/API layers.</li>
+        <li>Error text, styling, placement, and accessibility checks are accepted.</li>
+        <li>Approved defects and residual risks are documented.</li>
+      </ul>
+    </section>
+
+    <section class="report-section">
+      <h2><span class="section-number">15</span>Recommended Automation Scope</h2>
+      <h3>Automate now</h3>
+      <ul>
+        <li>Valid login smoke flow.</li>
+        <li>Invalid email format and domain validation.</li>
+        <li>Email and password boundary limits.</li>
+        <li>Invalid credential bottom-page message.</li>
+        <li>Password masking and direct API/server-side validation checks.</li>
+      </ul>
+      <h3>Defer</h3>
+      <ul>
+        <li>Broad visual pixel comparison until design baselines are approved.</li>
+        <li>Full browser/device matrix until support is confirmed.</li>
+        <li>Advanced penetration testing until security test scope and tooling are approved.</li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>

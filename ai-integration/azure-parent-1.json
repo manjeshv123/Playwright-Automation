@@ -1,0 +1,86 @@
+﻿{
+    "id":  1,
+    "rev":  1,
+    "fields":  {
+                   "System.AreaPath":  "CreatioCRM",
+                   "System.TeamProject":  "CreatioCRM",
+                   "System.IterationPath":  "CreatioCRM",
+                   "System.WorkItemType":  "Epic",
+                   "System.State":  "New",
+                   "System.Reason":  "New",
+                   "System.AssignedTo":  {
+                                             "displayName":  "Bharath Reddy K",
+                                             "url":  "https://spsprodcin3.vssps.visualstudio.com/A4b2d1e3d-7a33-4a91-bba1-6d11373708bb/_apis/Identities/9404a432-3857-6e7f-af2c-26985568f716",
+                                             "_links":  {
+                                                            "avatar":  {
+                                                                           "href":  "https://dev.azure.com/bharattechacademy11/_apis/GraphProfile/MemberAvatars/msa.OTQwNGE0MzItMzg1Ny03ZTdmLWFmMmMtMjY5ODU1NjhmNzE2"
+                                                                       }
+                                                        },
+                                             "id":  "9404a432-3857-6e7f-af2c-26985568f716",
+                                             "uniqueName":  "bharattechacademy11@outlook.com",
+                                             "imageUrl":  "https://dev.azure.com/bharattechacademy11/_apis/GraphProfile/MemberAvatars/msa.OTQwNGE0MzItMzg1Ny03ZTdmLWFmMmMtMjY5ODU1NjhmNzE2",
+                                             "descriptor":  "msa.OTQwNGE0MzItMzg1Ny03ZTdmLWFmMmMtMjY5ODU1NjhmNzE2"
+                                         },
+                   "System.CreatedDate":  "2026-12-06T06:38:49.687Z",
+                   "System.CreatedBy":  {
+                                            "displayName":  "Bharath Reddy K",
+                                            "url":  "https://spsprodcin3.vssps.visualstudio.com/A4b2d1e3d-7a33-4a91-bba1-6d11373708bb/_apis/Identities/9404a432-3857-6e7f-af2c-26985568f716",
+                                            "_links":  {
+                                                           "avatar":  {
+                                                                          "href":  "https://dev.azure.com/bharattechacademy11/_apis/GraphProfile/MemberAvatars/msa.OTQwNGE0MzItMzg1Ny03ZTdmLWFmMmMtMjY5ODU1NjhmNzE2"
+                                                                      }
+                                                       },
+                                            "id":  "9404a432-3857-6e7f-af2c-26985568f716",
+                                            "uniqueName":  "bharattechacademy11@outlook.com",
+                                            "imageUrl":  "https://dev.azure.com/bharattechacademy11/_apis/GraphProfile/MemberAvatars/msa.OTQwNGE0MzItMzg1Ny03ZTdmLWFmMmMtMjY5ODU1NjhmNzE2",
+                                            "descriptor":  "msa.OTQwNGE0MzItMzg1Ny03ZTdmLWFmMmMtMjY5ODU1NjhmNzE2"
+                                        },
+                   "System.ChangedDate":  "2026-12-06T06:38:49.687Z",
+                   "System.ChangedBy":  {
+                                            "displayName":  "Bharath Reddy K",
+                                            "url":  "https://spsprodcin3.vssps.visualstudio.com/A4b2d1e3d-7a33-4a91-bba1-6d11373708bb/_apis/Identities/9404a432-3857-6e7f-af2c-26985568f716",
+                                            "_links":  {
+                                                           "avatar":  {
+                                                                          "href":  "https://dev.azure.com/bharattechacademy11/_apis/GraphProfile/MemberAvatars/msa.OTQwNGE0MzItMzg1Ny03ZTdmLWFmMmMtMjY5ODU1NjhmNzE2"
+                                                                      }
+                                                       },
+                                            "id":  "9404a432-3857-6e7f-af2c-26985568f716",
+                                            "uniqueName":  "bharattechacademy11@outlook.com",
+                                            "imageUrl":  "https://dev.azure.com/bharattechacademy11/_apis/GraphProfile/MemberAvatars/msa.OTQwNGE0MzItMzg1Ny03ZTdmLWFmMmMtMjY5ODU1NjhmNzE2",
+                                            "descriptor":  "msa.OTQwNGE0MzItMzg1Ny03ZTdmLWFmMmMtMjY5ODU1NjhmNzE2"
+                                        },
+                   "System.CommentCount":  0,
+                   "System.Title":  "User Login Experience",
+                   "Microsoft.VSTS.Common.StateChangeDate":  "2026-12-06T06:38:49.687Z",
+                   "Microsoft.VSTS.Common.Priority":  2,
+                   "Microsoft.VSTS.Common.ValueArea":  "Business",
+                   "System.Description":  "\u003cdiv\u003e\u003cp style=\"margin:0cm;font-size:12pt;font-family:Georgia, serif;text-align:justify;\"\u003e\u003cb\u003e\u003cspan style=\"font-family:\u0026quot;Calibri\u0026quot;,sans-serif;\"\u003eBusiness Description:\u003c/span\u003e\u003c/b\u003e\u003cspan style=\"font-family:\u0026quot;Calibri\u0026quot;,sans-serif;\"\u003e The login experience for existing users should be secure,\nuser-friendly, and fast. The login page should support multiple methods for\nsigning in, including email and password, as well as third-party providers like\nLinkedIn, Google, and Facebook. The page should be compliant with accessibility\nstandards and optimized for performance across different devices.\u003c/span\u003e \u003c/p\u003e\u003cbr\u003e \u003c/div\u003e"
+               },
+    "multilineFieldsFormat":  {
+                                  "System.Description":  "html"
+                              },
+    "_links":  {
+                   "self":  {
+                                "href":  "https://dev.azure.com/bharattechacademy11/1dcdb373-ace5-4a11-8bcd-a94e9f467866/_apis/wit/workItems/1"
+                            },
+                   "workItemUpdates":  {
+                                           "href":  "https://dev.azure.com/bharattechacademy11/1dcdb373-ace5-4a11-8bcd-a94e9f467866/_apis/wit/workItems/1/updates"
+                                       },
+                   "workItemRevisions":  {
+                                             "href":  "https://dev.azure.com/bharattechacademy11/1dcdb373-ace5-4a11-8bcd-a94e9f467866/_apis/wit/workItems/1/revisions"
+                                         },
+                   "workItemComments":  {
+                                            "href":  "https://dev.azure.com/bharattechacademy11/1dcdb373-ace5-4a11-8bcd-a94e9f467866/_apis/wit/workItems/1/comments"
+                                        },
+                   "html":  {
+                                "href":  "https://dev.azure.com/bharattechacademy11/1dcdb373-ace5-4a11-8bcd-a94e9f467866/_workitems/edit/1"
+                            },
+                   "workItemType":  {
+                                        "href":  "https://dev.azure.com/bharattechacademy11/1dcdb373-ace5-4a11-8bcd-a94e9f467866/_apis/wit/workItemTypes/Epic"
+                                    },
+                   "fields":  {
+                                  "href":  "https://dev.azure.com/bharattechacademy11/1dcdb373-ace5-4a11-8bcd-a94e9f467866/_apis/wit/fields"
+                              }
+               },
+    "url":  "https://dev.azure.com/bharattechacademy11/1dcdb373-ace5-4a11-8bcd-a94e9f467866/_apis/wit/workItems/1"
+}

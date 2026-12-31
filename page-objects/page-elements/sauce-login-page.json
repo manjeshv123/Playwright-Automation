@@ -1,0 +1,7 @@
+{
+    "loginPageHeader": "//div[@class='login_logo']",
+    "usernametxt":"//input[@placeholder='Username']",
+    "passwordtxt":"//input[@placeholder='Password']",
+    "loginbtn":"//input[@class='submit-button btn_action']",
+    "loginSuccessMessage":"//span[text()='Products']"
+}

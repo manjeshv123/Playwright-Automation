@@ -1,0 +1,130 @@
+﻿{
+    "id":  5,
+    "rev":  3,
+    "fields":  {
+                   "System.Id":  5,
+                   "System.AreaId":  10,
+                   "System.AreaPath":  "CreatioCRM",
+                   "System.TeamProject":  "CreatioCRM",
+                   "System.NodeName":  "CreatioCRM",
+                   "System.AreaLevel1":  "CreatioCRM",
+                   "System.Rev":  3,
+                   "System.AuthorizedDate":  "2026-12-14T10:19:19.6Z",
+                   "System.RevisedDate":  "9999-01-01T00:00:00Z",
+                   "System.IterationId":  7,
+                   "System.IterationPath":  "CreatioCRM\\Sprint 1",
+                   "System.IterationLevel1":  "CreatioCRM",
+                   "System.IterationLevel2":  "Sprint 1",
+                   "System.WorkItemType":  "User Story",
+                   "System.State":  "New",
+                   "System.Reason":  "New",
+                   "System.AssignedTo":  {
+                                             "displayName":  "Bharath Reddy K",
+                                             "url":  "https://spsprodcin3.vssps.visualstudio.com/A4b2d1e3d-7a33-4a91-bba1-6d11373708bb/_apis/Identities/9404a432-3857-6e7f-af2c-26985568f716",
+                                             "_links":  {
+                                                            "avatar":  {
+                                                                           "href":  "https://dev.azure.com/bharattechacademy11/_apis/GraphProfile/MemberAvatars/msa.OTQwNGE0MzItMzg1Ny03ZTdmLWFmMmMtMjY5ODU1NjhmNzE2"
+                                                                       }
+                                                        },
+                                             "id":  "9404a432-3857-6e7f-af2c-26985568f716",
+                                             "uniqueName":  "bharattechacademy11@outlook.com",
+                                             "imageUrl":  "https://dev.azure.com/bharattechacademy11/_apis/GraphProfile/MemberAvatars/msa.OTQwNGE0MzItMzg1Ny03ZTdmLWFmMmMtMjY5ODU1NjhmNzE2",
+                                             "descriptor":  "msa.OTQwNGE0MzItMzg1Ny03ZTdmLWFmMmMtMjY5ODU1NjhmNzE2"
+                                         },
+                   "System.CreatedDate":  "2026-12-06T06:42:25.35Z",
+                   "System.CreatedBy":  {
+                                            "displayName":  "Bharath Reddy K",
+                                            "url":  "https://spsprodcin3.vssps.visualstudio.com/A4b2d1e3d-7a33-4a91-bba1-6d11373708bb/_apis/Identities/9404a432-3857-6e7f-af2c-26985568f716",
+                                            "_links":  {
+                                                           "avatar":  {
+                                                                          "href":  "https://dev.azure.com/bharattechacademy11/_apis/GraphProfile/MemberAvatars/msa.OTQwNGE0MzItMzg1Ny03ZTdmLWFmMmMtMjY5ODU1NjhmNzE2"
+                                                                      }
+                                                       },
+                                            "id":  "9404a432-3857-6e7f-af2c-26985568f716",
+                                            "uniqueName":  "bharattechacademy11@outlook.com",
+                                            "imageUrl":  "https://dev.azure.com/bharattechacademy11/_apis/GraphProfile/MemberAvatars/msa.OTQwNGE0MzItMzg1Ny03ZTdmLWFmMmMtMjY5ODU1NjhmNzE2",
+                                            "descriptor":  "msa.OTQwNGE0MzItMzg1Ny03ZTdmLWFmMmMtMjY5ODU1NjhmNzE2"
+                                        },
+                   "System.ChangedDate":  "2026-12-06T06:46:52.47Z",
+                   "System.ChangedBy":  {
+                                            "displayName":  "Bharath Reddy K",
+                                            "url":  "https://spsprodcin3.vssps.visualstudio.com/A4b2d1e3d-7a33-4a91-bba1-6d11373708bb/_apis/Identities/9404a432-3857-6e7f-af2c-26985568f716",
+                                            "_links":  {
+                                                           "avatar":  {
+                                                                          "href":  "https://dev.azure.com/bharattechacademy11/_apis/GraphProfile/MemberAvatars/msa.OTQwNGE0MzItMzg1Ny03ZTdmLWFmMmMtMjY5ODU1NjhmNzE2"
+                                                                      }
+                                                       },
+                                            "id":  "9404a432-3857-6e7f-af2c-26985568f716",
+                                            "uniqueName":  "bharattechacademy11@outlook.com",
+                                            "imageUrl":  "https://dev.azure.com/bharattechacademy11/_apis/GraphProfile/MemberAvatars/msa.OTQwNGE0MzItMzg1Ny03ZTdmLWFmMmMtMjY5ODU1NjhmNzE2",
+                                            "descriptor":  "msa.OTQwNGE0MzItMzg1Ny03ZTdmLWFmMmMtMjY5ODU1NjhmNzE2"
+                                        },
+                   "System.AuthorizedAs":  {
+                                               "displayName":  "Microsoft.VisualStudio.Services.TFS",
+                                               "url":  "https://spsprodcin3.vssps.visualstudio.com/A4b2d1e3d-7a33-4a91-bba1-6d11373708bb/_apis/Identities/00000002-0000-8888-8000-000000000000",
+                                               "_links":  {
+                                                              "avatar":  {
+                                                                             "href":  "https://dev.azure.com/bharattechacademy11/_apis/GraphProfile/MemberAvatars/s2s.MDAwMDAwMDItMDAwMC04ODg4LTgwMDAtMDAwMDAwMDAwMDAwQDJjODk1OTA4LTA0ZTAtNDk1Mi04OWZkLTU0YjAwNDZkNjI4OA"
+                                                                         }
+                                                          },
+                                               "id":  "00000002-0000-8888-8000-000000000000",
+                                               "uniqueName":  "00000002-0000-8888-8000-000000000000@2c895908-04e0-4952-89fd-54b0046d6288",
+                                               "imageUrl":  "https://dev.azure.com/bharattechacademy11/_apis/GraphProfile/MemberAvatars/s2s.MDAwMDAwMDItMDAwMC04ODg4LTgwMDAtMDAwMDAwMDAwMDAwQDJjODk1OTA4LTA0ZTAtNDk1Mi04OWZkLTU0YjAwNDZkNjI4OA",
+                                               "descriptor":  "s2s.MDAwMDAwMDItMDAwMC04ODg4LTgwMDAtMDAwMDAwMDAwMDAwQDJjODk1OTA4LTA0ZTAtNDk1Mi04OWZkLTU0YjAwNDZkNjI4OA"
+                                           },
+                   "System.PersonId":  320095608,
+                   "System.Watermark":  37,
+                   "System.CommentCount":  0,
+                   "System.Title":  "Login Form Validations for basic Login with user credentials",
+                   "System.BoardColumn":  "New",
+                   "System.BoardColumnDone":  false,
+                   "Microsoft.VSTS.Scheduling.StoryPoints":  5.0,
+                   "Microsoft.VSTS.Common.StateChangeDate":  "2026-12-06T06:42:25.35Z",
+                   "Microsoft.VSTS.Common.Priority":  2,
+                   "Microsoft.VSTS.Common.ValueArea":  "Business",
+                   "WEF_2F375525CC4E499689CDA6162B7A6B2D_System.ExtensionMarker":  true,
+                   "WEF_2F375525CC4E499689CDA6162B7A6B2D_Kanban.Column":  "New",
+                   "WEF_2F375525CC4E499689CDA6162B7A6B2D_Kanban.Column.Done":  false,
+                   "System.Description":  "\u003cdiv\u003e\u003cp style=\"margin:0cm;font-size:12pt;font-family:Georgia, serif;margin-left:18.0pt;text-align:justify;\"\u003e\u003cb\u003e\u003cspan style=\"font-family:\u0026quot;Calibri\u0026quot;,sans-serif;\"\u003eDescription:\u003c/span\u003e\u003c/b\u003e\u003cspan style=\"font-family:\u0026quot;Calibri\u0026quot;,sans-serif;\"\u003e As an existing user, I want to log in to\nmy Creatio CRM account using my business email and password through a secure\nand well-designed form and get the errors when we update invalid credentials.\u003c/span\u003e \u003c/p\u003e\u003cbr\u003e \u003c/div\u003e",
+                   "Microsoft.VSTS.Common.AcceptanceCriteria":  "\u003cdiv\u003e\u003cp style=\"margin:0cm;font-size:12pt;font-family:Georgia, serif;margin-left:18.0pt;text-align:justify;\"\u003e\u003cb\u003e\u003cspan style=\"font-family:\u0026quot;Calibri\u0026quot;,sans-serif;\"\u003eAcceptance Criteria:\u003c/span\u003e\u003c/b\u003e\u003cspan style=\"font-family:\u0026quot;Calibri\u0026quot;,sans-serif;\"\u003e\u003c/span\u003e \u003c/p\u003e\u003cul style=\"margin-bottom:0cm;\"\u003e\u003cli\u003e\u003cspan lang=EN-GB style=\"font-family:\u0026quot;Calibri\u0026quot;,sans-serif;\"\u003eBusiness Email field should be highlighted with red color and ‘\u003cspan style=\"color:red;\"\u003eInvalid email format’ \u003c/span\u003eerror should be displayed when\nuser enters invalid email format and domain names.\u003c/span\u003e \u003c/li\u003e\u003cli\u003e\u003cspan lang=EN-GB style=\"font-family:\u0026quot;Calibri\u0026quot;,sans-serif;\"\u003eBusiness Email field should be highlighted with red color and ‘\u003cspan style=\"color:red;\"\u003eInvalid email format’ \u003c/span\u003eerror should be displayed when\nuser enters email with more than 400 chars.\u003c/span\u003e \u003c/li\u003e\u003cli\u003e\u003cspan lang=EN-GB style=\"font-family:\u0026quot;Calibri\u0026quot;,sans-serif;\"\u003ePassword field should be highlighted with red color and ‘\u003cspan style=\"color:red;\"\u003eInvalid value. Value must contain up to\u0026nbsp;\u003cb\u003e100\u003c/b\u003e\u0026nbsp;characters’\n\u003c/span\u003eerror should be displayed when user enters password with more than 100\nchars.\u003c/span\u003e \u003c/li\u003e\u003cli\u003e\u003cspan lang=EN-GB style=\"font-family:\u0026quot;Calibri\u0026quot;,sans-serif;\"\u003e‘\u003cspan style=\"color:red;\"\u003eInvalid email or password’ \u003c/span\u003eerror\nshould be displayed at the bottom of the page when user enters invalid username\n/password and try to login.\u003c/span\u003e \u003c/li\u003e \u003c/ul\u003e\u003cbr\u003e \u003c/div\u003e",
+                   "System.Parent":  1
+               },
+    "multilineFieldsFormat":  {
+                                  "System.Description":  "html",
+                                  "Microsoft.VSTS.Common.AcceptanceCriteria":  "html"
+                              },
+    "relations":  [
+                      {
+                          "rel":  "System.LinkTypes.Hierarchy-Reverse",
+                          "url":  "https://dev.azure.com/bharattechacademy11/1dcdb373-ace5-4a11-8bcd-a94e9f467866/_apis/wit/workItems/1",
+                          "attributes":  {
+                                             "isLocked":  false,
+                                             "name":  "Parent"
+                                         }
+                      }
+                  ],
+    "_links":  {
+                   "self":  {
+                                "href":  "https://dev.azure.com/bharattechacademy11/1dcdb373-ace5-4a11-8bcd-a94e9f467866/_apis/wit/workItems/5"
+                            },
+                   "workItemUpdates":  {
+                                           "href":  "https://dev.azure.com/bharattechacademy11/1dcdb373-ace5-4a11-8bcd-a94e9f467866/_apis/wit/workItems/5/updates"
+                                       },
+                   "workItemRevisions":  {
+                                             "href":  "https://dev.azure.com/bharattechacademy11/1dcdb373-ace5-4a11-8bcd-a94e9f467866/_apis/wit/workItems/5/revisions"
+                                         },
+                   "workItemComments":  {
+                                            "href":  "https://dev.azure.com/bharattechacademy11/1dcdb373-ace5-4a11-8bcd-a94e9f467866/_apis/wit/workItems/5/comments"
+                                        },
+                   "html":  {
+                                "href":  "https://dev.azure.com/bharattechacademy11/1dcdb373-ace5-4a11-8bcd-a94e9f467866/_workitems/edit/5"
+                            },
+                   "workItemType":  {
+                                        "href":  "https://dev.azure.com/bharattechacademy11/1dcdb373-ace5-4a11-8bcd-a94e9f467866/_apis/wit/workItemTypes/User%20Story"
+                                    },
+                   "fields":  {
+                                  "href":  "https://dev.azure.com/bharattechacademy11/1dcdb373-ace5-4a11-8bcd-a94e9f467866/_apis/wit/fields"
+                              }
+               },
+    "url":  "https://dev.azure.com/bharattechacademy11/1dcdb373-ace5-4a11-8bcd-a94e9f467866/_apis/wit/workItems/5"
+}
