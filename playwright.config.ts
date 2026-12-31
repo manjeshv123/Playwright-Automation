@@ -24,7 +24,7 @@ export default defineConfig({
 
   use: {
     trace: 'on',
-    video: 'on',
+    video: 'off',
     screenshot: 'on',
 
     launchOptions: {
