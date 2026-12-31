@@ -32,8 +32,8 @@ export class PlaceOrderSteps{
     }
 
     async verifyCheckoutSuccessMessageIsDisplayed(){
-        await this.web.wait(2000); // Wait for 2 seconds to ensure the checkout success message is displayed
-        await this.web.elementIsVisible(placeOrderPageElements.checkoutsuccessmessage);
+        await expect(this.page.locator(placeOrderPageElements.checkoutsuccessmessage)).toHaveText('Thank you for your order!');
+        //await this.web.elementIsVisible(placeOrderPageElements.checkoutsuccessmessage);
     }
 
 }
