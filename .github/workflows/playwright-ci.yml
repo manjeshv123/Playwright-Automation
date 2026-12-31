@@ -30,10 +30,10 @@ jobs:
         run: npm ci
 
       - name: Install Playwright Browsers
-        run: npx playwright install --with-deps chromium
+        run: npx playwright install chromium
 
       - name: Execute Playwright Tests
-        run: npx playwright test
+        run: npm test
 
       - name: Upload Playwright Report
         if: always()
@@ -42,6 +42,7 @@ jobs:
           name: playwright-report
           path: playwright-report/
           retention-days: 30
+          if-no-files-found: warn
 
       - name: Upload Test Results
         if: always()
@@ -50,3 +51,4 @@ jobs:
           name: playwright-results
           path: test-results/
           retention-days: 30
+          if-no-files-found: warn
