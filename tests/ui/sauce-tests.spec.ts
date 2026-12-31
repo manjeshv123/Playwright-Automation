@@ -16,12 +16,10 @@ test.beforeEach(async ({ page }) => {
     login = new SauceLoginSteps(page);
     addtocart = new AddToCartSteps(page);
     placeorder = new PlaceOrderSteps(page);
+    //await login.launchApplication();
 
 });
 
-test('verify Application Launch', async () => {
-    await login.launchApplication();
-});
 
 test('verify Login Page is launched successfully', async () => {
     await login.launchApplication();
