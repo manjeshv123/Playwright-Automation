@@ -7,12 +7,21 @@
 
     // Environment Settings
     // See also https://aka.ms/tsconfig/module
+<<<<<<< HEAD
     "module": "nodenext",
     "target": "esnext",
     "types": [],
     // For nodejs:
     // "lib": ["esnext"],
     // "types": ["node"],
+=======
+   // "module": "nodenext",
+    "target": "esnext",
+    //"types": [],
+    // For nodejs:
+    // "lib": ["esnext"],
+     "types": ["node"],
+>>>>>>> f0749a1f1dac99fec8f2d92a419497bc9a95445d
     // and npm install -D @types/node
 
     // Other Outputs
@@ -40,5 +49,10 @@
     "noUncheckedSideEffectImports": true,
     "moduleDetection": "force",
     "skipLibCheck": true,
+<<<<<<< HEAD
+=======
+    "noEmit":true,
+    "allowImportingTsExtensions":true
+>>>>>>> f0749a1f1dac99fec8f2d92a419497bc9a95445d
   }
 }

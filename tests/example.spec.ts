@@ -1,5 +1,6 @@
 import { test, expect } from '@playwright/test';
 
+<<<<<<< HEAD
 test.beforeEach(async ({ page }) => {
   await page.goto('https://the-internet.herokuapp.com/');
   await page.waitForTimeout(2000);
@@ -85,4 +86,24 @@ await expect(page.getByRole('heading', { name: 'Welcome to the-internet' })).toB
     expect(a).toContain(b);
     console.log("Soft Assertion is executed");
   })
+=======
+test('has title', async ({ page }) => {
+  await page.goto('https://playwright.dev/');
+
+  // Expect a title "to contain" a substring.
+  await expect(page).toHaveTitle(/Playwright/);
+});
+
+test('get started link', async ({ page }) => {
+  await page.goto('https://playwright.dev/');
+
+  // Click the get started link.
+  await page.getByRole('link', { name: 'Get started' }).click();
+
+  // Expects page to have a heading with the name of Installation.
+  await expect(page.getByRole('heading', { name: 'Installation' })).toBeVisible();
+});
+
+
+>>>>>>> f0749a1f1dac99fec8f2d92a419497bc9a95445d
 
