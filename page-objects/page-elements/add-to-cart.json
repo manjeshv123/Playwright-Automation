@@ -1,0 +1,4 @@
+{
+    "addToCartButton": "//button[text()='Add to cart']",
+    "carticon": "//span[@class='shopping_cart_badge']"
+}

@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>QA Requirements Analysis - Azure 45747</title>
+<style>
+:root{--primary:#17365d;--primary-light:#2f67a1;--accent:#14b8a6;--success:#15803d;--warning:#b45309;--danger:#b91c1c;--surface:#fff;--page-bg:#eef4f8;--text:#1f2937;--muted:#64748b;--border:#dbe5ec;--shadow:0 8px 24px rgba(23,54,93,.10)}
+*{box-sizing:border-box}body{margin:0;background:var(--page-bg);color:var(--text);font-family:Inter,"Segoe UI",Arial,sans-serif;font-size:15px;line-height:1.55}h1,h2,h3{line-height:1.25;margin-top:0;color:var(--primary)}h1{font-size:30px;margin-bottom:8px}h2{font-size:21px;margin:0}h3{font-size:16px;margin:14px 0 8px}.report-header{padding:28px max(24px,calc((100% - 1180px)/2));color:#fff;background:linear-gradient(135deg,var(--primary),var(--primary-light))}.report-header h1{color:#fff}.report-header p{margin:5px 0;color:#e7f1fb}.report-container{max-width:1180px;margin:24px auto 48px;padding:0 20px}.summary-grid,.metadata-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin:16px 0 24px}.metadata-card,.report-section{background:var(--surface);border:1px solid var(--border);border-radius:12px;box-shadow:var(--shadow)}.metadata-card{padding:14px}.metadata-card strong{display:block;color:var(--muted);font-size:12px;text-transform:uppercase;letter-spacing:.04em;margin-bottom:4px}.report-section{margin:18px 0;padding:22px;overflow:hidden;border-left:4px solid var(--accent)}.section-heading{display:flex;align-items:center;gap:10px;margin-bottom:14px}.section-number{display:inline-flex;width:34px;height:34px;align-items:center;justify-content:center;border-radius:50%;background:#dff7f3;color:#0f766e;font-weight:800}.story-key,.status-badge,.priority-badge{display:inline-block;border-radius:999px;padding:4px 10px;font-size:13px;font-weight:700}.story-key{background:#dff7f3;color:#0f766e}.status-badge{background:#e8edf4;color:var(--primary)}.priority-p0{background:#fee2e2;color:#991b1b}.priority-p1{background:#ffedd5;color:#9a3412}.priority-p2{background:#fef3c7;color:#92400e}.priority-p3{background:#e5e7eb;color:#374151}.table-scroll{overflow-x:auto;margin-top:12px}.report-table{width:100%;border-collapse:collapse;margin-top:12px}.report-table th{background:#eaf2f8;color:var(--primary);text-align:left}.report-table th,.report-table td{border:1px solid var(--border);padding:10px 12px;vertical-align:top}.report-table tbody tr:nth-child(even){background:#f8fbfd}.report-table tbody tr:hover{background:#edf7f5}.scenario-table{min-width:930px}.callout{border-left:4px solid;border-radius:8px;padding:12px 14px;margin:12px 0}.callout-info{background:#eff6ff;border-color:#2563eb}.callout-warning{background:#fffbeb;border-color:var(--warning)}.callout-success{background:#f0fdf4;border-color:var(--success)}.callout-danger{background:#fef2f2;border-color:var(--danger)}.risk-item,.checklist{margin:10px 0;padding-left:22px}.risk-item li,.checklist li{margin:7px 0}.fact{color:#0f766e;font-weight:700}.assumption{color:#92400e;font-weight:700}.question{color:#1d4ed8;font-weight:700}.muted{color:var(--muted)}.small{font-size:13px}.badge{display:inline-block;padding:3px 8px;border-radius:999px;background:#e8edf4;color:var(--primary);font-weight:700;font-size:12px}.source-link{color:#fff;text-decoration:underline}a{color:#2563eb}blockquote{border-left:4px solid var(--accent);margin:12px 0;padding:8px 14px;background:#f8fbfd}ul,ol{padding-left:22px}li{margin:5px 0}@media(max-width:720px){.report-container{margin-top:12px;padding:0 12px}.report-section{padding:16px}.metadata-grid,.summary-grid{grid-template-columns:1fr 1fr}.report-table{min-width:680px}.report-header{padding:24px 16px}h1{font-size:25px}}@media print{body{background:#fff}.report-header{print-color-adjust:exact}.report-container{max-width:none;margin:0;padding:0}.report-section,.metadata-card{box-shadow:none;break-inside:avoid}.report-section{border-left-width:3px}.table-scroll{overflow:visible}.report-table{min-width:0}}
+</style>
+</head>
+<body>
+<header class="report-header">
+  <h1>QA Requirements Analysis</h1>
+  <p><span class="story-key">Azure 45747</span> &nbsp; <span class="status-badge">Active</span></p>
+  <p>Azure DevOps · Digital Transformation · Retrieved 2026-12-31 12:51 UTC</p>
+</header>
+<main class="report-container">
+  <div class="summary-grid">
+    <div class="metadata-card"><strong>Source</strong>Azure DevOps</div>
+    <div class="metadata-card"><strong>Project</strong>Digital Transformation</div>
+    <div class="metadata-card"><strong>Story</strong>45747</div>
+    <div class="metadata-card"><strong>Status</strong>Active</div>
+    <div class="metadata-card"><strong>Priority</strong><span class="priority-badge priority-p2">Priority 2</span></div>
+    <div class="metadata-card"><strong>Last Updated</strong>2026-12-29 19:58 UTC</div>
+  </div>
+
+  <section class="report-section" id="s1">
+    <div class="section-heading"><span class="section-number">1</span><h2>Story Metadata</h2></div>
+    <div class="table-scroll"><table class="report-table"><tbody>
+      <tr><th>Source</th><td>Azure DevOps</td><th>Project</th><td>Digital Transformation</td></tr>
+      <tr><th>Story ID / key</th><td>45747</td><th>Work item type</th><td>User Story</td></tr>
+      <tr><th>Title</th><td colspan="3">SUN-040996 | TTS EU – Update Customer reference logic in Sales order messages to support "TT" prefix without impacting existing "TTS" orders</td></tr>
+      <tr><th>Status / reason</th><td>Active / Implementation started</td><th>Priority</th><td><span class="priority-badge priority-p2">2</span></td></tr>
+      <tr><th>Severity</th><td>Not provided in work item</td><th>Story points / estimate</th><td>Not provided; comment records Sunrise HLE 4.5 hours</td></tr>
+      <tr><th>Assignee</th><td>Tanveer Singh</td><th>Created by</th><td>Vivian Gao</td></tr>
+      <tr><th>UAT tester</th><td>Joseph Mathew</td><th>Business approver</th><td>Elizabeth Wojtecka</td></tr>
+      <tr><th>Area / iteration</th><td>D365 Program / DEC 2026</td><th>Tags</th><td>D365; ECOM; Finance; TTS EU</td></tr>
+      <tr><th>Created</th><td>2026-12-04 19:16 UTC</td><th>Last updated</th><td>2026-12-29 19:58 UTC</td></tr>
+      <tr><th>Revision</th><td>17</td><th>Comment count</th><td>10</td></tr>
+    </tbody></table></div>
+  </section>
+
+  <section class="report-section" id="s2">
+    <div class="section-heading"><span class="section-number">2</span><h2>Story Content</h2></div>
+    <h3>Description</h3>
+    <p><span class="fact">Fact:</span> This change request updates the logic that creates the Customer reference in Sales order messages (<code>sunECommMessages_ECommSalesOrders</code>, Message header).</p>
+    <p>The current logic removes the first three characters of the eComm order Id to strip a TikTok prefix. This works for TTS UK/TTS US orders using "TTS", but TTS EU uses "TT". Removing three characters removes the first digit of the order number.</p>
+    <div class="callout callout-info"><strong>Required logic:</strong> If order Id starts with "TTS", remove 3 characters. Else if it starts with "TT", remove 2 characters. Otherwise keep current logic unchanged. The "TTS" check must run before "TT" because "TTS" also starts with "TT".</div>
+    <h3>Acceptance Criteria</h3>
+    <ol>
+      <li>TTS EU order <code>TT576997831396202715</code> gives Customer reference <code>576997831396202715</code>.</li>
+      <li>TTS UK and TTS US orders with prefix "TTS" give the same Customer reference as today.</li>
+      <li>Non-TikTok ECOM orders are not affected.</li>
+      <li>The Customer reference flows correctly from the Sales order message to the created sales order.</li>
+      <li>Test scenarios include TTS EU "TT", TTS UK "TTS", TTS US "TTS", and non-TikTok ECOM.</li>
+    </ol>
+    <h3>Business Value</h3>
+    <p><span class="fact">Fact from comments:</span> The correct reference enables Finance to match settlements received from Ideal against invoices using Customer Reference as the common link. Without the change, AR must manually manipulate Excel data to derive desired reference numbers.</p>
+    <h3>Dependencies / Linked Items</h3>
+    <ul>
+      <li>Parent work item 41594 (Hierarchy-Reverse / Parent).</li>
+      <li>Related work item 43739 (D365 Customer Setup for TTS EU), mentioned in the story comments.</li>
+      <li>Sunrise development ticket / change implementation is referenced in comments; exact work item ID is not stated in fetched data.</li>
+      <li>WebMethods process sends orders to D365 test environments; test order routing/capability is a dependency.</li>
+    </ul>
+    <h3>Constraints / Out of Scope</h3>
+    <ul>
+      <li>No change to eComm order Id or any other field in Sales order messages.</li>
+      <li>No data fix for records already processed.</li>
+      <li>No change to the webMethods payload.</li>
+      <li>Fix required in CRPNEW for testing, then Prod.</li>
+    </ul>
+    <h3>Notable Comments</h3>
+    <ul>
+      <li>2026-12-18: Ryan Chin stated the deployment to CRPNew and UpgradeNew may include the change; confirmation was requested. QA needs TTS EU, TTS UK, ECOM, and TTS US orders sent to CRPNew, then later StagingNew for UAT.</li>
+      <li>2026-12-14: From Nick in the Sunrise ticket: change should be done, with internal testing in dev6 pending confirmation.</li>
+      <li>2026-12-09: Ryan Chin requested test orders sent to D365 CRPNew for LE400 TTS EU, TTS UK, ECOM, and other entities for regression.</li>
+      <li>2026-12-09: HLE approved; comment records 4.5 hours estimate and attachment <code>Estimation and Tracking SUN-040998 2026-12-02.xlsx</code>.</li>
+      <li>2026-12-04: Business rationale states correct reference flows to Customer Transactions / Customer Reference for Finance settlement matching.</li>
+    </ul>
+    <h3>Attachments</h3>
+    <ul>
+      <li><code>Estimation and Tracking SUN-040998 2026-12-02.xlsx</code> (23,355 bytes, attached 2026-12-09).</li>
+      <li><code>Sales Order Messages - Customer Reference Change_Gemini.docx</code> (427,725 bytes, attached 2026-12-08).</li>
+      <li>Description contains embedded images/attachment references, but filenames were not exposed as attachment metadata.</li>
+    </ul>
+  </section>
+
+  <section class="report-section" id="s3">
+    <div class="section-heading"><span class="section-number">3</span><h2>Requirement Breakdown</h2></div>
+    <h3>What is this user story?</h3>
+    <p>A change request to make Customer reference prefix stripping prefix-aware for TTS EU "TT" orders while preserving existing "TTS" behavior.</p>
+    <h3>What needs to be developed?</h3>
+    <ul>
+      <li>Check order Id prefix "TTS" first; remove exactly 3 characters.</li>
+      <li>If "TTS" does not match, check "TT"; remove exactly 2 characters.</li>
+      <li>For all other prefixes/order Id formats, retain current logic unchanged.</li>
+      <li>Store resulting reference in the Sales order message Customer reference field.</li>
+    </ul>
+    <h3>What needs to be tested?</h3>
+    <ul>
+      <li>Positive TTS EU "TT" transformation and downstream sales order flow.</li>
+      <li>Regression for TTS UK and TTS US "TTS" behavior.</li>
+      <li>Non-TikTok ECOM no-change behavior.</li>
+      <li>Boundary/negative prefixes, exact prefix ordering, malformed/short values, and other entities.</li>
+      <li>Downstream D365 sales order Customer reference and Finance-facing matching behavior.</li>
+    </ul>
+  </section>
+
+  <section class="report-section" id="s4">
+    <div class="section-heading"><span class="section-number">4</span><h2>QA Validation Checklist</h2></div>
+    <h3>Functional validations</h3>
+    <ul class="checklist">
+      <li>Order Id <code>TT576997831396202715</code> produces <code>576997831396202715</code>.</li>
+      <li>Order Id <code>TTS577004471307835899</code> continues to produce <code>577004471307835899</code>.</li>
+      <li>TTS US "TTS" order produces current reference unchanged.</li>
+      <li>Non-TikTok ECOM order follows current logic unchanged.</li>
+      <li>Customer reference flows from Sales order message to created sales order.</li>
+    </ul>
+    <h3>Negative / boundary validations</h3>
+    <ul class="checklist">
+      <li>Order Id exactly "TT" or "TTS" with no numeric suffix: expected behavior is not defined; clarify before sign-off.</li>
+      <li>Order Id "T" / "TTT" / "TTSX" / lowercase "tt"/"tts": behavior not specified; confirm case sensitivity and exact-prefix rules.</li>
+      <li>Order Id with "TT" embedded but not at start: must not trigger "TT" logic.</li>
+      <li>Order Id starting "TTS" must use 3-character removal, not 2-character removal.</li>
+      <li>Short values, null/blank, spaces, and special characters: behavior not provided.</li>
+    </ul>
+    <h3>Data / UI / API / DB checks</h3>
+    <ul class="checklist">
+      <li>DB: inspect Sales order message record and Customer reference field after creation.</li>
+      <li>DB: verify no change to eComm order Id or other Sales order message fields.</li>
+      <li>UI: verify created sales order displays the expected Customer reference.</li>
+      <li>API/integration: verify webMethods payload remains unchanged; the change is in Sales order message logic.</li>
+      <li>Data: verify no data fix is applied to already processed records.</li>
+      <li>Cross-environment: compare CRPNEW, StagingNew, and Prod behavior after deployment/cutover.</li>
+    </ul>
+  </section>
+
+  <section class="report-section" id="s5">
+    <div class="section-heading"><span class="section-number">5</span><h2>Test Scenarios And Coverage</h2></div>
+    <div class="table-scroll"><table class="report-table scenario-table"><thead><tr><th>ID</th><th>Scenario / data</th><th>Expected behavior / checks</th><th>Type</th><th>Priority</th><th>Regression</th></tr></thead><tbody>
+      <tr><td>AZ45747-S01</td><td>Smoke: deploy change to CRPNEW; create TT EU order <code>TT576997831396202715</code>.</td><td>Reference <code>576997831396202715</code>; message record and sales order show it.</td><td>Smoke</td><td>P0</td><td>Yes</td></tr>
+      <tr><td>AZ45747-S02</td><td>Sanity: TTS UK order <code>TTS577004471307835899</code>.</td><td>Reference remains <code>577004471307835899</code>; 3-character removal.</td><td>Sanity</td><td>P0</td><td>Yes</td></tr>
+      <tr><td>AZ45747-S03</td><td>Functional: TTS US order with "TTS" prefix.</td><td>Current reference behavior unchanged; no 2-character branch.</td><td>Functional</td><td>P0</td><td>Yes</td></tr>
+      <tr><td>AZ45747-S04</td><td>Functional: non-TikTok ECOM order.</td><td>Current logic unchanged; no unintended prefix stripping.</td><td>Functional</td><td>P0</td><td>Yes</td></tr>
+      <tr><td>AZ45747-S05</td><td>Functional: order Id "TT..." with a 1-digit suffix / exact example.</td><td>Remove exactly first 2 characters; retain full numeric suffix.</td><td>Functional</td><td>P0</td><td>Yes</td></tr>
+      <tr><td>AZ45747-S06</td><td>Boundary: order Id starts "TTS" and also starts "TT".</td><td>"TTS" branch runs first; remove 3, not 2.</td><td>Functional</td><td>P0</td><td>Yes</td></tr>
+      <tr><td>AZ45747-S07</td><td>Negative: "TT" embedded later / "TTT" / "TTSX".</td><td>Behavior follows clarified exact-prefix rule; no accidental match.</td><td>Functional</td><td>P1</td><td>Yes</td></tr>
+      <tr><td>AZ45747-S08</td><td>Negative: lowercase "tt"/"tts" or mixed case.</td><td>Behavior per clarified case-sensitivity rule.</td><td>Functional</td><td>P1</td><td>Yes</td></tr>
+      <tr><td>AZ45747-S09</td><td>Boundary: blank/null/short "TT"/"TTS" values.</td><td>Graceful behavior; no data loss; clarified expected outcome.</td><td>Functional</td><td>P1</td><td>Yes</td></tr>
+      <tr><td>AZ45747-S10</td><td>Regression: existing processed records before Prod cutover.</td><td>No data fix; existing references remain unchanged.</td><td>Regression</td><td>P1</td><td>Yes</td></tr>
+      <tr><td>AZ45747-S11</td><td>Integration: CRPNEW message → created sales order.</td><td>Reference is identical across message and sales order.</td><td>Functional</td><td>P0</td><td>Yes</td></tr>
+      <tr><td>AZ45747-S12</td><td>Integration: webMethods payload and other fields.</td><td>Payload unchanged; no other Sales order message field changes.</td><td>Regression</td><td>P1</td><td>Yes</td></tr>
+      <tr><td>AZ45747-S13</td><td>Cross-environment: StagingNew UAT and later D365 Version Upgrade.</td><td>Same behavior in UAT and upgrade environment; no regression.</td><td>Regression</td><td>P1</td><td>Yes</td></tr>
+      <tr><td>AZ45747-S14</td><td>Other entities: regression orders in non-LE400 entities.</td><td>No cross-entity regression; current behavior preserved.</td><td>Regression</td><td>P1</td><td>Yes</td></tr>
+    </tbody></table></div>
+  </section>
+
+  <section class="report-section" id="s6">
+    <div class="section-heading"><span class="section-number">6</span><h2>Priority, Severity, And Execution Strategy</h2></div>
+    <p><span class="fact">Story priority:</span> Azure Priority 2. <span class="fact">Severity:</span> Not provided. QA risk impact is high for the TTS EU reference and downstream Finance matching, but no formal severity field exists.</p>
+    <div class="table-scroll"><table class="report-table"><thead><tr><th>Execution order</th><th>Scenario group</th><th>Reason</th></tr></thead><tbody>
+      <tr><td>1</td><td>Smoke S01; exact TT example</td><td>Confirm build/deployment and core fix immediately.</td></tr>
+      <tr><td>2</td><td>Sanity S02/S03; TTS UK and US</td><td>Verify TTS branch and existing behavior.</td></tr>
+      <tr><td>3</td><td>Functional S04/S05/S06</td><td>Non-TikTok, exact TT, and branch-order behavior.</td></tr>
+      <tr><td>4</td><td>Integration S11/S12</td><td>Downstream sales order and unchanged payload/fields.</td></tr>
+      <tr><td>5</td><td>Negative/boundary S07/S08/S09</td><td>Clarified rules first; then edge behavior.</td></tr>
+      <tr><td>6</td><td>Regression S10/S13/S14</td><td>Existing records, UAT/upgrade, other entities.</td></tr>
+    </tbody></table></div>
+    <div class="callout callout-warning"><strong>Risk impact:</strong> A wrong prefix branch could remove one digit from a TTS EU reference or alter TTS UK/US behavior. Downstream Finance matching and AR effort may be impacted.</div>
+  </section>
+
+  <section class="report-section" id="s7">
+    <div class="section-heading"><span class="section-number">7</span><h2>Effort And Estimation</h2></div>
+    <div class="table-scroll"><table class="report-table"><thead><tr><th>Activity</th><th>Estimate</th><th>Assumption</th></tr></thead><tbody>
+      <tr><td>Test design</td><td>4–6 hours</td><td>Includes clarification of edge rules and scenario review.</td></tr>
+      <tr><td>Automation design / build</td><td>4–8 hours</td><td>Only if existing D365/API test framework supports message creation and DB/API checks.</td></tr>
+      <tr><td>Manual execution</td><td>6–10 hours</td><td>Includes CRPNEW order routing, DB/UI checks, and regression.</td></tr>
+      <tr><td>UAT / cross-environment regression</td><td>4–8 hours</td><td>Depends on StagingNew access and order routing.</td></tr>
+      <tr><td>Total suggested</td><td>14–24 hours manual; 18–32 hours with automation</td><td>Excludes waiting for order routing/deployment and unresolved questions.</td></tr>
+    </tbody></table></div>
+    <p class="muted small">Comment records a Sunrise HLE of 4.5 hours, but this is development estimate, not QA effort. Story points are not provided.</p>
+  </section>
+
+  <section class="report-section" id="s8">
+    <div class="section-heading"><span class="section-number">8</span><h2>Assumptions</h2></div>
+    <ul>
+      <li><span class="assumption">Assumption:</span> "TT" prefix is exact case-sensitive uppercase for TTS EU.</li>
+      <li><span class="assumption">Assumption:</span> "TTS" branch must run before "TT" as explicitly stated.</li>
+      <li><span class="assumption">Assumption:</span> Customer reference is derived only from eComm order Id and the same current logic location.</li>
+      <li><span class="assumption">Assumption:</span> Test orders can be routed to CRPNEW by WebMethods or an equivalent controlled method.</li>
+      <li><span class="assumption">Assumption:</span> Existing processed records remain unchanged; no backfill.</li>
+    </ul>
+  </section>
+
+  <section class="report-section" id="s9">
+    <div class="section-heading"><span class="section-number">9</span><h2>Questions For Product Owner / Sunrise</h2></div>
+    <ol>
+      <li><span class="question">Question:</span> Where exactly does the logic sit (SQL procedure, X++, mapping)? Does any other field/process use the same fixed 3-character removal logic?</li>
+      <li><span class="question">Question:</span> Is prefix matching case-sensitive and exact-start-only? What happens for lowercase/mixed case?</li>
+      <li><span class="question">Question:</span> What is the expected behavior for blank/null, exactly "TT"/"TTS", short values, spaces, and special characters?</li>
+      <li><span class="question">Question:</span> What is the exact Prod deployment date/time cutover for existing orders?</li>
+      <li><span class="question">Question:</span> Which Sunrise work item / change ID implements the fix? Is the change already in CRPNEW/UpgradeNew?</li>
+      <li><span class="question">Question:</span> Can WebMethods route Prod orders by ECOM customer, specific order, or date to test environments?</li>
+      <li><span class="question">Question:</span> Which entities and legal entities require regression beyond LE400 TTS EU/TTS UK/ECOM/TTS US?</li>
+      <li><span class="question">Question:</span> Is "TTS US" current behavior confirmed separately from TTS UK, or can one TTS representative be used?</li>
+    </ol>
+  </section>
+
+  <section class="report-section" id="s10">
+    <div class="section-heading"><span class="section-number">10</span><h2>Risks</h2></div>
+    <ul class="risk-item">
+      <li><strong>Product risk:</strong> Wrong branch order could remove 2 characters from "TTS" and alter established UK/US references.</li>
+      <li><strong>Product risk:</strong> A malformed/short order Id could create blank or incorrect Customer reference.</li>
+      <li><strong>Testing risk:</strong> Test orders may not be available or routable to CRPNEW/StagingNew.</li>
+      <li><strong>Dependency risk:</strong> Change deployment confirmation is unresolved; comment says CRPNEW/UpgradeNew may include it but confirmation was requested.</li>
+      <li><strong>Environment risk:</strong> StagingNew UAT and later D365 Version Upgrade may have different build/content or routing.</li>
+      <li><strong>Data risk:</strong> Existing processed records must not be backfilled; cutover point is required.</li>
+      <li><strong>Mitigation:</strong> Execute exact TT example first, then TTS UK/US regression, then negative/boundary after rule clarification.</li>
+      <li><strong>Mitigation:</strong> Capture message record, sales order, and payload evidence with timestamps and environment/build ID.</li>
+    </ul>
+  </section>
+
+  <section class="report-section" id="s11">
+    <div class="section-heading"><span class="section-number">11</span><h2>Environment Requirements</h2></div>
+    <ul>
+      <li>CRPNEW with fix deployed and confirmed build/deployment.</li>
+      <li>StagingNew for later UAT.</li>
+      <li>Prod for cutover validation only after approved deployment and exact cutover timestamp.</li>
+      <li>WebMethods / ECOM order routing to send controlled orders to target D365 environments.</li>
+      <li>D365 Sales order messages, created sales orders, and Customer Transactions / Customer Reference visibility.</li>
+      <li>Database access or approved query capability for message record and field validation.</li>
+      <li>Other entities for regression, subject to Product confirmation.</li>
+    </ul>
+    <div class="callout callout-warning">Deployment confirmation is a blocker: comments indicate the change may be in CRPNEW/UpgradeNew, but confirmation was requested and not recorded as resolved.</div>
+  </section>
+
+  <section class="report-section" id="s12">
+    <div class="section-heading"><span class="section-number">12</span><h2>Test Data Strategy</h2></div>
+    <ul>
+      <li>Use synthetic controlled order IDs where allowed, especially exact TT example and TTS UK representative.</li>
+      <li>Use production-like ECOM/TikTok order structure for downstream integration behavior.</li>
+      <li>Use separate TTS EU, TTS UK, TTS US, and non-TikTok ECOM datasets.</li>
+      <li>Retain original order Id, expected reference, environment, build, timestamp, and created sales order ID for evidence.</li>
+      <li>Use unique identifiers to avoid collision with existing records.</li>
+      <li>Do not modify already processed records; create new test orders only.</li>
+      <li>Cleanup test records only if the environment owner approves; preserve evidence for sign-off.</li>
+    </ul>
+  </section>
+
+  <section class="report-section" id="s13">
+    <div class="section-heading"><span class="section-number">13</span><h2>Entry Criteria</h2></div>
+    <ul class="checklist">
+      <li>Fix deployed to target environment and build/deployment confirmed.</li>
+      <li>Exact prefix/case/null behavior clarified for unresolved edge cases.</li>
+      <li>Test orders are available and routable to CRPNEW.</li>
+      <li>D365 message/sales order access and DB/UI query access are available.</li>
+      <li>Expected references for TTS EU, UK, US, and non-TikTok ECOM are approved.</li>
+      <li>Environment owner confirms no active deployment or data refresh conflict.</li>
+    </ul>
+  </section>
+
+  <section class="report-section" id="s14">
+    <div class="section-heading"><span class="section-number">14</span><h2>Exit Criteria</h2></div>
+    <ul class="checklist">
+      <li>Exact TT example produces the full numeric reference with 2-character prefix removal.</li>
+      <li>TTS UK/TTS US behavior remains unchanged.</li>
+      <li>Non-TikTok ECOM behavior remains unchanged.</li>
+      <li>Customer reference flows correctly to created sales order.</li>
+      <li>No unintended change to eComm order Id, other message fields, or webMethods payload.</li>
+      <li>Existing processed records remain unchanged; no backfill required.</li>
+      <li>Critical P0/P1 scenarios pass; any unresolved P1 defect has approved risk acceptance.</li>
+      <li>Cross-environment regression completed for approved entities and UAT target.</li>
+      <li>Evidence retained: environment/build, order Id, message record, sales order, timestamp, and screenshots/query output.</li>
+    </ul>
+  </section>
+
+  <section class="report-section" id="s15">
+    <div class="section-heading"><span class="section-number">15</span><h2>Recommended Automation Scope</h2></div>
+    <h3>Automate now</h3>
+    <ul>
+      <li>Exact TT example and expected reference assertion.</li>
+      <li>TTS UK/TTS US regression assertions for unchanged reference.</li>
+      <li>Non-TikTok ECOM no-change assertion.</li>
+      <li>Branch-order test: "TTS" must use 3-character removal before "TT".</li>
+      <li>DB/API validation of message Customer reference and created sales order reference.</li>
+    </ul>
+    <h3>Defer</h3>
+    <ul>
+      <li>Full order creation/routing automation until WebMethods routing and environment APIs are stable.</li>
+      <li>Prod cutover/cutoff automation until exact deployment timestamp and approval process are defined.</li>
+      <li>Visual/Finance settlement matching automation until downstream process and data access are confirmed.</li>
+    </ul>
+    <div class="callout callout-success"><strong>Automation recommendation:</strong> Prefer a focused API/DB regression suite for prefix transformation and downstream reference consistency. Keep end-to-end order routing as a controlled manual/integration check until routing is reliable.</div>
+  </section>
+
+  <footer class="report-section">
+    <p class="muted small">Report generated from Azure DevOps work item 45747 using the available AZURE_TFS_URL / AZURE_TFS_PAT credentials. Retrieval timestamp: 2026-12-31 12:51 UTC. Source work item last updated: 2026-12-29 19:58 UTC. Facts are distinguished from assumptions and questions in the report.</p>
+  </footer>
+</main>
+</body>
+</html>

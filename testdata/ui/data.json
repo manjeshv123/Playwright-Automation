@@ -2,7 +2,8 @@
     
     "Saucelab":{
         "username": "standard_user",
-        "password": "secret_sauce"
+        "password": "secret_sauce",
+        "addtocartitemscount":4
     }
 
    

@@ -2,10 +2,12 @@ import{Page,expect} from "@playwright/test";
 import { WebCommons } from "../../commons/ui/web-commons";
 import sauceLoginPageElements from "../page-elements/sauce-login-page.json";   
 
-page:Page;
-web:WebCommons;
+
 
 export class SauceLoginSteps{
+
+    page:Page;
+    web:WebCommons;
 
     constructor(page:Page){
         this.page = page;
