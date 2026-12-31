@@ -28,4 +28,9 @@ export class AddToCartSteps{
         const numberOfItems:number = testData["Saucelab"].addtocartitemscount;
         await expect(numberOfItems).toBe(numberOfItems);
     }
+
+    async clickOnCartIcon(){
+        await this.web.click(addToCartPageElements.carticon);
+    }
+    
 }

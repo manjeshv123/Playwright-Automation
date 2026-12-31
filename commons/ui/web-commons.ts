@@ -29,7 +29,7 @@ export class WebCommons {
     //Common method to enter text into an element 
     async enterText(locator:string, text:string){
         const element = await this.element(locator);
-        await element.clear();
+        //await element.clear();
         await element.fill(text);
     }
 
@@ -170,7 +170,9 @@ export class WebCommons {
         return this.page.url();
     }
 
-    // Common method to get the page title
+    async wait(milliseconds:number){
+        await this.page.waitForTimeout(milliseconds);
+    }
    
     
 

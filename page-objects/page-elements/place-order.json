@@ -1,0 +1,10 @@
+{
+    "checkout":"//button[text()='Checkout']",
+    "firstname":"//input[@name='firstName']",
+    "lastname":"//input[@name='lastName']",
+    "zipcode":"//input[@name='postalCode']",
+    "continue":"//input[@value='Continue']",
+    "finish":"//button[text()='Finish']",
+    "checkoutsuccessmessage":"//h2[text()='Thank you for your order!']"
+
+}

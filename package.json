@@ -5,6 +5,7 @@
   "main": "index.js",
   "scripts": {
     "saucelab": "npx playwright test tests/ui/sauce --project=chromium --headed",
+    "debug:saucelab": "npx playwright test tests/ui/sauce --project=chromium --headed --debug",
     "ui": "npx playwright test tests/ui  --project=chromium  --headed",
     "debug": "npx playwright test --project=chromium --headed --debug",
     "api" :"npx playwright test tests/api --project=chromium",

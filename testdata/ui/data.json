@@ -3,7 +3,10 @@
     "Saucelab":{
         "username": "standard_user",
         "password": "secret_sauce",
-        "addtocartitemscount":4
+        "addtocartitemscount":4,
+        "checkoutfirstname": "John",
+        "checkoutlastname": "Doe",
+        "checkoutzipcode": "123456"
     }
 
    
