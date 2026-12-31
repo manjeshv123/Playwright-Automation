@@ -59,6 +59,6 @@ test('Place Order and Verify Checkout Success Message', async () => {
     await placeorder.enterCheckoutDetails(testdata.checkoutfirstname,testdata.checkoutlastname,testdata.checkoutzipcode);
     await placeorder.clickOnContinue();
     await placeorder.clickOnFinish();
-   // await placeorder.verifyCheckoutSuccessMessageIsDisplayed();
+    await placeorder.verifyCheckoutSuccessMessageIsDisplayed();
 });
    

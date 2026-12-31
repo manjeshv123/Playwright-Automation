@@ -28,7 +28,7 @@ export default defineConfig({
     screenshot: 'on',
 
     launchOptions: {
-      slowMo: 2000,
+      slowMo: 1000,
     },
   },
 

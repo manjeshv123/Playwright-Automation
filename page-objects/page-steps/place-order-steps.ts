@@ -32,8 +32,8 @@ export class PlaceOrderSteps{
     }
 
     async verifyCheckoutSuccessMessageIsDisplayed(){
-        await expect(this.page.locator(placeOrderPageElements.checkoutsuccessmessage)).toHaveText('Thank you for your order!');
-        //await this.web.elementIsVisible(placeOrderPageElements.checkoutsuccessmessage);
+        //await expect(this.page.locator(placeOrderPageElements.checkoutsuccessmessage)).toHaveText('Thank you for your order!');
+        await this.web.elementIsVisible(placeOrderPageElements.checkoutsuccessmessage);
     }
 
 }
