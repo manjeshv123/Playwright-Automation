@@ -29,17 +29,17 @@ jobs:
       - name: Install Dependencies
         run: npm ci
 
-      - name: Install Playwright Browsers
+      - name: Install Chromium Browser
         run: npx playwright install chromium
 
       - name: Execute Playwright Tests
-        run: npm test
+        run: npm run saucelab
 
-      - name: Upload Playwright Report
+      - name: Upload Playwright HTML Report
         if: always()
         uses: actions/upload-artifact@v5
         with:
-          name: playwright-report
+          name: playwright-html-report
           path: playwright-report/
           retention-days: 30
           if-no-files-found: warn
@@ -48,7 +48,7 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v5
         with:
-          name: playwright-results
+          name: playwright-test-results
           path: test-results/
           retention-days: 30
           if-no-files-found: warn
